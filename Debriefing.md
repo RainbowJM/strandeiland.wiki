@@ -1,11 +1,13 @@
 # Duurzaam, groen en sociaal Strandeiland
 ## Debriefing
-- Hilal Tapan 
-- Jevona Magdalena
-- Keïsha Alexander
-- Laiba Choudhry
-- Pip Harsveld 
-- Ine van den Hoven
+> 30 - 05 -2023
+
+- Hilal Tapan: [hilal.tapan@hva.nl](mailto:hilal.tapan@hva.nl) 
+- Jevona Magdalena: [jevona.magdalena@hva.nl](mailto:jevona.magdalena@hva.nl) 
+- Keïsha Alexander: [keisha.alexander@hva.nl](mailto:keisha.alexander@hva.nl) 
+- Laiba Choudhry: [laiba.choudhry@hva.nl](mailto:laiba.choudhry@hva.nl) 
+- Pip Harsveld: [pip.harsveld@hva.nl](mailto:pip.harsveld@hva.nl) 
+- Ine van den Hoven: [ine.van.den.hoven@hva.nl](mailto:ine.van.den.hoven@hva.nl)
 ----
 ### Mindmap
 ![Meesterproef-3](https://github.com/RainbowJM/strandeiland/assets/90068272/4b576bdd-c8f4-48fb-a827-c916b89ea08c)
