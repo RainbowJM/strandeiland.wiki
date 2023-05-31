@@ -1,11 +1,11 @@
 # Duurzaam, groen en sociaal Strandeiland
 ## Debriefing
-Hilal Tapan 
-Jevona Magdalena
-Keïsha Alexander
-Laiba Choudhry
-Pip Harsveld 
-Ine van den Hoven
+- Hilal Tapan 
+- Jevona Magdalena
+- Keïsha Alexander
+- Laiba Choudhry
+- Pip Harsveld 
+- Ine van den Hoven
 
 
 ## Contactgegevens
