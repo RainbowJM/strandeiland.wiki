@@ -14,11 +14,11 @@
 
 
 ## Contactgegevens
-Bedrijfsnaam: CrossmarX
-Contactpersoon: Michel Vogler 
-Telefoonnummer: +31654771927
-Datum aanvraag: dinsdag 30 mei 2023
-Datum oplevering: donderdag 29 juni 2023
+- Bedrijfsnaam: CrossmarX
+- Contactpersoon: Michel Vogler 
+- Telefoonnummer: +31654771927
+- Datum aanvraag: dinsdag 30 mei 2023
+- Datum oplevering: donderdag 29 juni 2023
 
 
 ## Achtergrondinformatie
