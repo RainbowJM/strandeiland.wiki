@@ -10,7 +10,7 @@
 - [Daily Scrum]()
 
 ## Wiki's
-- [Wiki van Keisha]()
-- [Wiki van Laiba]()
-- [Wiki van Hilal]()
-- [Wiki van Jevona]()
+- [Wiki van Keisha](https://github.com/K3A101/meesterproef-2223)
+- [Wiki van Laiba](https://github.com/laibaaac/meesterproef-2223)
+- [Wiki van Hilal](https://github.com/Hilal-Tapan/meesterproef-2223)
+- [Wiki van Jevona](https://github.com/RainbowJM/meesterproef-2223)
