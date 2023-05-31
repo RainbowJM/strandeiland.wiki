@@ -6,6 +6,9 @@
 - Laiba Choudhry
 - Pip Harsveld 
 - Ine van den Hoven
+----
+### Mindmap
+![Meesterproef-3](https://github.com/RainbowJM/strandeiland/assets/90068272/4b576bdd-c8f4-48fb-a827-c916b89ea08c)
 
 
 ## Contactgegevens
