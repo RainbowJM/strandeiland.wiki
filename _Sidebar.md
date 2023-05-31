@@ -4,7 +4,7 @@
 - [Coding Standards](https://github.com/RainbowJM/strandeiland/wiki/Coding-standards)
 
 ## Concept
-- [Ideegeneratie]()
+- [Ideegeneratie](https://github.com/RainbowJM/strandeiland/wiki/Ideegeneratie)
 - [Design]()
 - [API]()
 - [Daily Scrum]()
