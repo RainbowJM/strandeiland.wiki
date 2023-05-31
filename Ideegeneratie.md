@@ -19,3 +19,29 @@ Verder worden een chat opgesteld waar bewoners realtime met elkaar kunnen chatte
 ## Brainstomsessie
 
 ![brainstorming](https://github.com/RainbowJM/strandeiland/assets/90068272/ef212918-becc-4520-9a14-97c778d7043a)
+In de brainstormsessie hebben we samen bedacht aan nieuwe functionaliteiten die we kunnen toevoegen en hoe we dit project gaat aanpakken.  
+
+### Nieuwe functionaliteiten
+- realtime chat
+- Applicatie installeerbaar maken
+- Overzichtpagina's van alle wensen
+- Overzicht wensen van eigen gemaakt wensen
+- detailpagina van een wens
+- Sidebar in de overzichtpagina met het recent/laatst gemaakte wensen
+- Filtreren op basis van thema's, oudheid en populariteit
+- Formulier pagina waar je de wens kan maken en versturen
+- Het profielfotos van trekkers in een carrousel
+
+
+## Planning
+Hier is een planning voor ons project. 
+### Vakken 
+- Progressive Web App, om de applicatie installeerbaar en offline beschikbaar te maken
+- Web App from scratch: 
+- HCD: 
+- Css to the rescue
+- Real time web: de chat functie die we willen toevoegen op elk wens 
+
+
+### API
+Voor ons API gaan we een database gebruikers om de dynamische content te bewaren. Wanneer de gebruiker een nieuwe wens publiceert wordt die ook opgeslagen.
