@@ -1,7 +1,7 @@
 # Debriefing
 - [Inleiding]()
 - [Debriefing]()
-- [Coding Standards]()
+- [Coding Standards](https://github.com/RainbowJM/strandeiland/wiki/Coding-standards)
 
 ## Concept
 - [Ideegeneratie]()
