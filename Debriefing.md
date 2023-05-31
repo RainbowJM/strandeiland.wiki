@@ -30,7 +30,8 @@ Het CrossmarX Application Platform maakt het mogelijk om zonder uitgebreide prog
 ## Zijn er belangrijk mijlpalen of gebeurtenissen?
 De jaarlijkse Rapid Application Development Race is 3 maal achter elkaar gewonnen door CrossmarX.
 Drie jaar op rij winnen is nooit eerder voorgekomen in de geschiedenis van de RAD Race. De juryleden, bestaande uit IT-opinion-leaders, waren zeer onder de indruk, vooral omdat de opdrachten elk jaar zo uiteenlopend waren. Het bewijst de kracht van het CrossmarX Application Platform. CrossmarX heeft hiermee aangetoond dat applicaties met korte doorlooptijden gerealiseerd en aangepast kunnen worden. Hiermee wordt een proces van continue verbetering en groei naar het gewenste einddoel ondersteund.
-Opdrachtomschrijving
+
+## Opdrachtomschrijving
 Het bedrijf CrossmarX wil een nieuwe functionaliteit toevoegen voor de hallostrandeiland.nl website waar IJburg bewoners nieuwe voorstellen kunnen insturen voor de nieuwe wijk van Strandeiland. Hiermee wordt de communicatie tussen toekomstige bewoners van Strandeiland en de projectleiders van de gemeente Amsterdam bevorderd. Het doel is om via Hallo Strandeiland goede ideeën en voorstellen te verzamelen, te verbeteren en de mooie en haalbare ideeën/voorstellen gerealiseerd te krijgen. 
 
 ## Aanleiding
