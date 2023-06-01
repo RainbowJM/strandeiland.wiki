@@ -7,14 +7,15 @@ Welcome to our Minor Web product biography of the master's thesis. In this docum
 - Keïsha Alexander
 - Laiba Choudhry
 
+***
 
 ### Client
 - Michel Vogler - Founder of CrossmarX
 
-
 ### Coach
 - Koop Reynders
 
+***
 
 ### Functionalities
 #### Filtering
