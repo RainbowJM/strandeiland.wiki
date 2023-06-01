@@ -6,9 +6,11 @@
 ## Concept
 - [Ideegeneratie](https://github.com/RainbowJM/strandeiland/wiki/Ideegeneratie)
 - [Design]()
+- [Functionaliteiten](https://github.com/RainbowJM/strandeiland/wiki/Functionaliteiten)
 - [API]()
 - [Database]()
 - [Daily Scrum]()
+
 
 ## Reviews
 - [Coding Review](https://github.com/RainbowJM/strandeiland/wiki/Coding-review)
