@@ -10,6 +10,10 @@
 - [Daily Scrum]()
 
 ## Reviews
+- [Coding Review](https://github.com/RainbowJM/strandeiland/wiki/Coding-review)
+- [Design Review](https://github.com/RainbowJM/strandeiland/wiki/Design-review
+
+
 
 ## Wiki's
 - [Wiki van Keisha](https://github.com/K3A101/meesterproef-2223)
