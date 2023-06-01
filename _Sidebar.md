@@ -7,6 +7,7 @@
 - [Ideegeneratie](https://github.com/RainbowJM/strandeiland/wiki/Ideegeneratie)
 - [Design]()
 - [API]()
+- [Database]()
 - [Daily Scrum]()
 
 ## Reviews
