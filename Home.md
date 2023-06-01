@@ -1,5 +1,7 @@
 # Product biography
-Welcome to our Minor Web product biography of the master's thesis. In this document we are going to describe our whole process and what we all during this project.
+Welkom bij onze minor web productbiografie voor het vak meesterproef. 
+Hier gaan wij onze proces voor de aankomende 5 weken voor het project Hallo Strandeiland beschrijven.  
+
 
 ### Team members:
 - Jevona Magdalena
@@ -7,7 +9,7 @@ Welcome to our Minor Web product biography of the master's thesis. In this docum
 - Keïsha Alexander
 - Laiba Choudhry
 
-### Client
+### Opdrachtgever
 - Michel Vogler - Founder of CrossmarX
 
 ### Coach
