@@ -11,7 +11,7 @@
 
 ## Reviews
 - [Coding Review](https://github.com/RainbowJM/strandeiland/wiki/Coding-review)
-- [Design Review](https://github.com/RainbowJM/strandeiland/wiki/Design-review
+- [Design Review](https://github.com/RainbowJM/strandeiland/wiki/Design-review)
 
 
 
