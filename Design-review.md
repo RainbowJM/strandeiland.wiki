@@ -1,0 +1,1 @@
+Van de docenten: Vasilis van Gemert, Sanne 't Hooft en Koop Reynders
