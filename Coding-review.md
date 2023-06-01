@@ -1,0 +1,1 @@
+Van de docenten: Robert Spier, Joost Faber en Justus Sturkenboom 
