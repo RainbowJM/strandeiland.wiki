@@ -1,4 +1,4 @@
-# Coding Standards 
+# Coding Agreements 
 Coding standarts geeft een uniform uiterlijk aan de codes die door verschillende developers zijn geschreven. Het verbetert de leesbaarheid en onderhoudbaarheid van de code en het vermindert ook de complexiteit. Het helpt bij het hergebruik van code en helpt om fouten gemakkelijk te detecteren.
 
 ## Algemene coding standarts
