@@ -13,6 +13,7 @@ Coding standarts geeft een uniform uiterlijk aan de codes die door verschillende
 * Gebruik van camelCase.
 * Structuur javaScript is eerst variabelen, daarna logica, daarna functies.
 * Alleen gebruik van const en lets
+* Javascript, css en html in modules opdelen.
 
 
 ## Voordelen van coding standarts:
