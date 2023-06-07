@@ -1,15 +1,19 @@
 # Coding Agreements 
 Coding standarts geeft een uniform uiterlijk aan de codes die door verschillende developers zijn geschreven. Het verbetert de leesbaarheid en onderhoudbaarheid van de code en het vermindert ook de complexiteit. Het helpt bij het hergebruik van code en helpt om fouten gemakkelijk te detecteren.
 
-## Algemene coding standarts
+## Onze coding agreements
 * Schrijf zo min mogelijk code.
 * Gebruik de juiste namen voor alles.
 * Zet je code in blokken/alinea's.
 * Gebruik inspringing om het begin en einde van besturingsstructuren te markeren.
-* Gebruik geen lange functies. Idealiter voert een enkele functie een enkele taak uit.
 * Gebruik het DRY (Don't Repeat Yourself) principe. Automatiseer repetitieve taken wanneer nodig. Hetzelfde stuk code mag niet worden herhaald in het script.
 * Gebruik een hoofdletter voor speciale SQL-woorden en functienamen om ze te onderscheiden van tabel- en kolomnamen.
 * Vermijd lange rijen. Het is voor mensen gemakkelijker om regelblokken te lezen die horizontaal kort en verticaal lang zijn.
+* Alles comments en id's classes (benoemingen) in het Engels.
+* Gebruik van camelCase.
+* Structuur javaScript is eerst variabelen, daarna logica, daarna functies.
+* Alleen gebruik van const en lets
+
 
 ## Voordelen van coding standarts:
 * Biedt uniformiteit aan de code die door verschillende ingenieurs is gemaakt.
