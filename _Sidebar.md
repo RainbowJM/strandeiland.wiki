@@ -2,7 +2,7 @@
 - [Inleiding]()
 - [Debriefing](https://github.com/RainbowJM/strandeiland/wiki/Debriefing)
 - [Coding Standards](https://github.com/RainbowJM/strandeiland/wiki/Coding-standards)
-- [Daily Scrum/Retrospective]()
+- [Daily Scrum/Retrospective](https://github.com/RainbowJM/strandeiland/wiki/Daily-scrum--Retrospective)
 
 ## Concept
 - [Ideegeneratie](https://github.com/RainbowJM/strandeiland/wiki/Ideegeneratie)
