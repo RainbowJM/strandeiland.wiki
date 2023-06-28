@@ -1,3 +1,6 @@
+## Moscow
+![moscow](https://github.com/Hilal-Tapan/meesterproef-2223/blob/main/docs/img/MOSCOW.png)
+
 #### Filtering
 We willen een filterfunctionaliteit zodat mensen kunnen filteren tussen wensen. We bedachten zelf twee verschillende filters. Een zoekfilter waar je filtert op label en een filter waar je filtert op nieuwste, oudste en populariteit. Zo kan de gebruiker zoeken tussen verschillende wensen, maar ook de oudste of laatste etc.
 
