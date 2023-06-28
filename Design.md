@@ -9,7 +9,7 @@ Wanneer de gebruiker op de Hallo strandeiland website een wens wil bekijken, moe
 
 Hier is een link van de Figma bestand om het proces van de [overzichtspagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1%3A327&mode=design&t=8XON3wiakvqLemkV-1)
 
-### Feature 
+### Features 
 - [x] Gebruikers kunnen een overzicht zien van alle gemaakte wensen
 - [x] Gebruikers kunnen het aantal reacties per wens zien 
 - [x] Gebruikers kunnen de thema's per wens zien
@@ -21,12 +21,11 @@ Hier is een link van de Figma bestand om het proces van de [overzichtspagina](ht
 ## Wens detailpagina
 Gebruikers kunnen ook wensen bekijken op de detail pagina. Hier kom je op via de overzichtpagina. Op deze pagina worden de gebruikers en hun rollen weergegeven. Dus je hebt trekkers, helpers en delers en al deze leden hiervan zijn te vinden op deze pagina. Ook kun je op hun account klikken en zo ga je naar hun profiel (de gebruikerspagina). Ook kun je op deze pagina meer lezen over de wens, je ziet de thema's en het tijdstip dat de wens is geplaatst. Daarnaast is zijn er realtime berichten beschikbaar. Hier kan je berichten sturen naar andere leden en reageren op elkaar. Als je meer over de detailpagina wil lezen kun je in deze [productbiografie](https://github.com/Hilal-Tapan/meesterproef-2223) bekijken!
 
-![image]()
-![image]()
+![image](https://github.com/Hilal-Tapan/meesterproef-2223/blob/main/docs/img/detailpage.png)
 
-Hier is een link van het Figma bestand om het proces van de [gebruikerspagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1-328&mode=design&t=zWdY59zNF4Ka8VDM-0)
+Hier is een link van het Figma bestand om het proces van de [detailpagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1-328&mode=design&t=zWdY59zNF4Ka8VDM-0) te zien!
 
-### Feature 
+### Features
 - [x] Gebruikers kunnen meer informatie lezen over de wens
 - [x] Gebruikers kunnen trekkers, helpers en delers zien
 - [x] Gebruikers kunnen realtime berichten sturen naar elkaar
@@ -44,7 +43,7 @@ Als je meer over de gebruikerspagina wil lezen kun je in de [productbiografie](h
 Hier is een link van de Figma bestand om het proces van het [formulier pagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1-329&mode=design&t=5Lk4YwvQcW79ve3S-0
 )
 
-### Feature 
+### Features
 - [x] Wanneer de gebruiker per ongeluk zijn pagina refresht, hoeft hij dmv de localstorage niet alles weer in te vullen, alles blijft staan.
 - [x] De Gebruiker kan een wens aanmaken voor een veranderingen in strandeiland
 - [x] De Gebruiker ziet meteen door middel van validatie of ze de content goed hebben ingevult
@@ -65,7 +64,7 @@ Als je meer over de gebruikerspagina wilt lezen kun je in de [productbiografie](
 
 Hier is een link van het Figma bestand om het proces van de [gebruikerspagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1-331&mode=design&t=rJ5xft8Qu1jUvHFA-0)
 
-### Feature 
+### Features
 - [x] Gebruikers kunnen gebruikers biografie lezen
 - [x] Gebruikers kunnen zien welke wensen de gebruiker heeft gemaakt
 - [x] Gebruikers kunnen zien de reacties van een gebruiker bij een wens
