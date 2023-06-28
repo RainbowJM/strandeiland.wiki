@@ -15,7 +15,7 @@ Hier is een link van de Figma bestand om het proces van de [overzichtspagina](ht
 - [x] Gebruikers kunnen het aantal reacties per wens zien 
 - [x] Gebruikers kunnen de thema's per wens zien
 - [x] Gebruikers kunnen een nieuwe wens aanmaken als ze op een knop klikt.
-
+- [x] Gebruikers kunnen de laatst gemaakte wensen zien.
 ---
 ## Wens Detailspagina
 
