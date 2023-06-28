@@ -1,8 +1,7 @@
 # Prototype Design
 
 ## Wensen overzichtspagina 
-Wanneer de gebruiker op de Hallo strandeiland website een wens wil bekijken, moet ze eerst naar de wensen overzichtspagina komen. Op deze pagina komen alle gemaakte wensen van de leden van de community platform. Hier kunnen ze per wens bekijken wat het inhoudt, de bijbehorende thema's en de hoeveelheid reacties. De reacties zijn verdeeld drie gebruikers rollen. De rollen zijn de trekkers, helpers en delers. Elk gebruiker rol hebben een icoon. De icoon voor de trekkers is de drie personen, voor de helpers is het een handschudden en delers hebben een duim omhoog icoon. Als je meer over de overzichtspagina wil lezen kun je in de [productbiografie](https://github.com/K3A101/meesterproef-2223) bekijken.
-
+Wanneer de gebruiker op de Hallo strandeiland website een wens wil bekijken, moet de gebruiker eerst naar de wensen overzichtspagina komen. Op deze pagina komen alle gemaakte wensen van de leden van de community platform. Hier kunnen ze per wens bekijken wat het inhoudt, de bijbehorende thema's en de hoeveelheid reacties. De reacties zijn verdeeld tot drie gebruikers rollen. De rollen zijn de trekkers, helpers en delers. Elk gebruiker rol hebben een icoon. De icoon voor de trekkers is de drie personen, voor de helpers is het een handschudden en delers hebben een duim omhoog icoon. Als je meer over de overzichtspagina wil lezen kun je in de [productbiografie](https://github.com/K3A101/meesterproef-2223) bekijken.
 
 ![image](https://github.com/RainbowJM/strandeiland/assets/90068272/b325dac8-a259-4da0-b901-47e246542c39)
 ![image](https://github.com/RainbowJM/strandeiland/assets/90068272/0b3b8169-455b-49a2-8bea-b3229cb4235a)
@@ -16,9 +15,25 @@ Hier is een link van de Figma bestand om het proces van de [overzichtspagina](ht
 - [x] Gebruikers kunnen de thema's per wens zien
 - [x] Gebruikers kunnen een nieuwe wens aanmaken als ze op een knop klikt.
 - [x] Gebruikers kunnen de laatst gemaakte wensen zien.
----
-## Wens Detailspagina
 
+***
+
+## Wens detailpagina
+Gebruikers kunnen ook wensen bekijken op de detail pagina. Hier kom je op via de overzichtpagina. Op deze pagina worden de gebruikers en hun rollen weergegeven. Dus je hebt trekkers, helpers en delers en al deze leden hiervan zijn te vinden op deze pagina. Ook kun je op hun account klikken en zo ga je naar hun profiel (de gebruikerspagina). Ook kun je op deze pagina meer lezen over de wens, je ziet de thema's en het tijdstip dat de wens is geplaatst. Daarnaast is zijn er realtime berichten beschikbaar. Hier kan je berichten sturen naar andere leden en reageren op elkaar. Als je meer over de detailpagina wil lezen kun je in deze [productbiografie](https://github.com/Hilal-Tapan/meesterproef-2223) bekijken!
+
+![image]()
+![image]()
+
+Hier is een link van het Figma bestand om het proces van de [gebruikerspagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1-328&mode=design&t=zWdY59zNF4Ka8VDM-0)
+
+### Feature 
+- [x] Gebruikers kunnen meer informatie lezen over de wens
+- [x] Gebruikers kunnen trekkers, helpers en delers zien
+- [x] Gebruikers kunnen realtime berichten sturen naar elkaar
+- [x] Gebruikers kunnen het aantal reacties per wens zien 
+- [x] Gebruikers kunnen de thema's per wens zien
+
+***
 
 ## Het formulier
 Bij het formulier pagina, kan de gebruiker terecht komen om een wens aan te maken. De gebruiker maakt een wens aan voor een veranderingen in strandeiland. De wensen worden naar de database verstuurt en die worden weer vertoond in het overzicht pagina. 
@@ -30,26 +45,25 @@ Hier is een link van de Figma bestand om het proces van het [formulier pagina](h
 )
 
 ### Feature 
-- [x] Wanneer de gebruiker perongeluk zijn pagina refresht, hoeft hij dmv de localstorage niet alles weer in te vullen. Alles blijft staan.
+- [x] Wanneer de gebruiker per ongeluk zijn pagina refresht, hoeft hij dmv de localstorage niet alles weer in te vullen, alles blijft staan.
 - [x] De Gebruiker kan een wens aanmaken voor een veranderingen in strandeiland
-- [x] De Gebruiker ziet meteen door middel van validatie, als hij de content goed invult
-- [x] De gebruiker kan vooraf al thema’s kiezen (om de filter beter te kunnen toepassen)
+- [x] De Gebruiker ziet meteen door middel van validatie of ze de content goed hebben ingevult
+- [x] De gebruiker kan vooraf al thema's kiezen (om de filter beter te kunnen toepassen)
 - [x] De gebruiker kan een afbeelding uploaden vanuit een link en het ook terug zien
 - [x] De gebruiker kan een afbeelding uploaden vanuit een bestand te selecteren
 
-
-
+***
 
 ## Gebruikerspagina
-Elke wens heeft 1 of meerder trekkers, delers en helpers. Elk van deze gebruiker heeft hun eigen pagina, waar je de informatie van de gebruikers terug zien.
+Elke wens heeft 1 of meerdere trekkers, delers en helpers. Elk van deze gebruiker heeft hun eigen pagina, waar je de informatie van de gebruikers terug zien.
 Je krijg de foto van de gebruikers zien en hun biografie.
-Verder zien je ook de wensen die de gebruiker heeft gemaakt en hun reacties bij andere wensen.
-Als je meer over de gebruikerspagina wil lezen kun je in de [productbiografie](https://github.com/RainbowJM/meesterproef-2223) bekijken.
+Verder zie je ook de wensen die de gebruiker heeft gemaakt en hun reacties bij andere wensen.
+Als je meer over de gebruikerspagina wilt lezen kun je in de [productbiografie](https://github.com/RainbowJM/meesterproef-2223) kijken.
 
 <img width="1352" alt="Screenshot 2023-06-28 at 14 43 00" src="https://github.com/RainbowJM/strandeiland/assets/59873140/f645bc09-efa4-41bb-8dad-9eef1dbd1c1c">
 <img width="1352" alt="Screenshot 2023-06-28 at 14 43 10" src="https://github.com/RainbowJM/strandeiland/assets/59873140/0993415a-ca27-49cf-aa2e-4a823e194799">
 
-Hier is een link van de Figma bestand om het proces van de [gebruikerspagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1-331&mode=design&t=rJ5xft8Qu1jUvHFA-0)
+Hier is een link van het Figma bestand om het proces van de [gebruikerspagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1-331&mode=design&t=rJ5xft8Qu1jUvHFA-0)
 
 ### Feature 
 - [x] Gebruikers kunnen gebruikers biografie lezen
