@@ -19,3 +19,7 @@
 - [Wiki van Laiba](https://github.com/laibaaac/meesterproef-2223)
 - [Wiki van Hilal](https://github.com/Hilal-Tapan/meesterproef-2223)
 - [Wiki van Jevona](https://github.com/RainbowJM/meesterproef-2223)
+
+
+## Bronnen
+- [Bronnenlijst]()
