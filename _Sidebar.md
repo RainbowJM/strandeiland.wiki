@@ -2,7 +2,7 @@
 - [Inleiding]()
 - [Debriefing](https://github.com/RainbowJM/strandeiland/wiki/Debriefing)
 - [Coding Standards](https://github.com/RainbowJM/strandeiland/wiki/Coding-standards)
-- [Daily Stand-ups/Retrospective](https://github.com/RainbowJM/strandeiland/wiki/Daily-Stand-ups--&-Retrospective)
+
 
 ## Concept
 - [Ideegeneratie](https://github.com/RainbowJM/strandeiland/wiki/Ideegeneratie)
@@ -10,7 +10,7 @@
 - [Functionaliteiten](https://github.com/RainbowJM/strandeiland/wiki/Functionaliteiten)
 - [API]()
 - [Database]()
-- [Daily Scrum]()
+- [Daily Stand-ups/Retrospective](https://github.com/RainbowJM/strandeiland/wiki/Daily-Stand-ups--&-Retrospective)
 
 
 ## Reviews
