@@ -24,7 +24,16 @@ Hier is een link van de Figma bestand om het proces van de [overzichtspagina](ht
 
 
 ## Gebruikerspagina
+Elke wens heeft 1 of meerder trekkers, delers en helpers. Elk van deze gebruiker heeft hun eigen pagina, waar je de informatie van de gebruikers terug zien.
+Je krijg de foto van de gebruikers zien en hun biografie.
+Verder zien je ook de wensen die de gebruiker heeft gemaakt en hun reacties bij andere wensen.
+
 <img width="1352" alt="Screenshot 2023-06-28 at 14 43 00" src="https://github.com/RainbowJM/strandeiland/assets/59873140/f645bc09-efa4-41bb-8dad-9eef1dbd1c1c">
 <img width="1352" alt="Screenshot 2023-06-28 at 14 43 10" src="https://github.com/RainbowJM/strandeiland/assets/59873140/0993415a-ca27-49cf-aa2e-4a823e194799">
 
-Hier is een link van de Figma bestand om het proces van de [gebruikerspagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1%3A327&mode=design&t=8XON3wiakvqLemkV-1)
+Hier is een link van de Figma bestand om het proces van de [gebruikerspagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1-331&mode=design&t=rJ5xft8Qu1jUvHFA-0)
+
+### Feature 
+- [x] Gebruikers kunnen gebruikers biografie lezen
+- [x] Gebruikers kunnen zien welke wensen de gebruiker heeft gemaakt
+- [x] Gebruikers kunnen zien de reacties van een gebruiker bij een wens
