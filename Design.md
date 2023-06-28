@@ -27,6 +27,7 @@ Hier is een link van de Figma bestand om het proces van de [overzichtspagina](ht
 Elke wens heeft 1 of meerder trekkers, delers en helpers. Elk van deze gebruiker heeft hun eigen pagina, waar je de informatie van de gebruikers terug zien.
 Je krijg de foto van de gebruikers zien en hun biografie.
 Verder zien je ook de wensen die de gebruiker heeft gemaakt en hun reacties bij andere wensen.
+Als je meer over de gebruikerspagina wil lezen kun je in de [productbiografie](https://github.com/RainbowJM/meesterproef-2223) bekijken.
 
 <img width="1352" alt="Screenshot 2023-06-28 at 14 43 00" src="https://github.com/RainbowJM/strandeiland/assets/59873140/f645bc09-efa4-41bb-8dad-9eef1dbd1c1c">
 <img width="1352" alt="Screenshot 2023-06-28 at 14 43 10" src="https://github.com/RainbowJM/strandeiland/assets/59873140/0993415a-ca27-49cf-aa2e-4a823e194799">
