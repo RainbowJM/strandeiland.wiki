@@ -24,11 +24,7 @@ Hier is een link van de Figma bestand om het proces van de [overzichtspagina](ht
 Bij het formulier pagina, kan de gebruiker terecht komen om een wens aan te maken. De gebruiker maakt een wens aan voor een veranderingen in strandeiland. De wensen worden naar de database verstuurt en die worden weer vertoond in het overzicht pagina. 
 Als je meer over de gebruikerspagina wil lezen kun je in de [productbiografie](https://github.com/laibaaac/meesterproef-2223) bekijken.
 
-
-
-<img width="1300" alt="Schermafbeelding 2023-06-28 om 15 17 39" src="https://github.com/RainbowJM/strandeiland/assets/94360732/de8a8dd1-d022-44b9-aa17-fd8c5a6ae5e6">
-
-<img width="1300" alt="Schermafbeelding 2023-06-28 om 15 17 47" src="https://github.com/RainbowJM/strandeiland/assets/94360732/a1b6dfe5-5358-482c-a2a6-27a6270c1096">
+<img width="731" alt="Screenshot 2023-06-28 at 23 16 04" src="https://github.com/RainbowJM/strandeiland/assets/59873140/1df7328e-c398-4be6-987d-c1984493fa8c">
 
 Hier is een link van de Figma bestand om het proces van het [formulier pagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1-329&mode=design&t=5Lk4YwvQcW79ve3S-0
 )
