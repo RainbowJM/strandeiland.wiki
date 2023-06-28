@@ -21,4 +21,4 @@
 
 
 ## Bronnen
-- [Bronnenlijst]()
+- [Bronnenlijst](https://github.com/RainbowJM/strandeiland/wiki/Bronnen)
