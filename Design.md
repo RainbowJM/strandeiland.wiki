@@ -21,6 +21,27 @@ Hier is een link van de Figma bestand om het proces van de [overzichtspagina](ht
 
 
 ## Het formulier
+Bij het formulier pagina, kan de gebruiker terecht komen om een wens aan te maken. De gebruiker maakt een wens aan voor een veranderingen in strandeiland. De wensen worden naar de database verstuurt en die worden weer vertoond in het overzicht pagina. 
+Als je meer over de gebruikerspagina wil lezen kun je in de [productbiografie](https://github.com/laibaaac/meesterproef-2223) bekijken.
+
+
+
+<img width="1300" alt="Schermafbeelding 2023-06-28 om 15 17 39" src="https://github.com/RainbowJM/strandeiland/assets/94360732/de8a8dd1-d022-44b9-aa17-fd8c5a6ae5e6">
+
+<img width="1300" alt="Schermafbeelding 2023-06-28 om 15 17 47" src="https://github.com/RainbowJM/strandeiland/assets/94360732/a1b6dfe5-5358-482c-a2a6-27a6270c1096">
+
+Hier is een link van de Figma bestand om het proces van het [formulier pagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1-329&mode=design&t=5Lk4YwvQcW79ve3S-0
+)
+
+### Feature 
+- [x] Wanneer de gebruiker perongeluk zijn pagina refresht, hoeft hij dmv de localstorage niet alles weer in te vullen. Alles blijft staan.
+- [x] De Gebruiker kan een wens aanmaken voor een veranderingen in strandeiland
+- [x] De Gebruiker ziet meteen door middel van validatie, als hij de content goed invult
+- [x] De gebruiker kan vooraf al thema’s kiezen (om de filter beter te kunnen toepassen)
+- [x] De gebruiker kan een afbeelding uploaden vanuit een link en het ook terug zien
+- [x] De gebruiker kan een afbeelding uploaden vanuit een bestand te selecteren
+
+
 
 
 ## Gebruikerspagina
