@@ -8,8 +8,7 @@
 - [Ideegeneratie](https://github.com/RainbowJM/strandeiland/wiki/Ideegeneratie)
 - [Design]()
 - [Functionaliteiten](https://github.com/RainbowJM/strandeiland/wiki/Functionaliteiten)
-- [API]()
-- [Database]()
+- [API/Database]()
 - [Daily Stand-ups/Retrospective](https://github.com/RainbowJM/strandeiland/wiki/Daily-Stand-ups--&-Retrospective)
 
 
