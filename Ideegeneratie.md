@@ -16,23 +16,24 @@ Ons prototype wordt gebaseerd op de huisstijl van Hallo Strandeiland gemaakt doo
 - helpers
 - delers
 
-Ze kunnen zien hoeveel mensen de wens supporten en kunnen ervoor kiezen om zelf ook mee te helpen. Verder word een chat opgesteld waar bewoners realtime berichten kunnen sturen naar elkaar. 
+Ze kunnen zien hoeveel mensen de wens ondersteunen en kunnen ervoor kiezen om zelf ook mee te helpen. Verder word een reactie functionaliteit opgesteld waar bewoners realtime reactie kunnen plaatsen op een wens. 
 
 
-## Brainstomsessie
+## Brainstom sessie
 ![brainstorming](https://github.com/RainbowJM/strandeiland/assets/90068272/ef212918-becc-4520-9a14-97c778d7043a)
 In de brainstormsessie hebben we samen gedacht aan nieuwe functionaliteiten die we kunnen toevoegen en hoe we dit project gaat aanpakken.  
 
 ### Nieuwe functionaliteiten
-- Realtime berichten sturen
+- Realtime reacties kunnen sturen
 - Applicatie installeerbaar maken
-- Overzichtpagina van alle wensen
-- Overzicht wensen van eigen gemaakt wensen
+- Overzichtspagina van alle wensen
+- Een gebruikerspagina met daarop de wensen die de gebruikers hebben gemaakt en de reacties die ze hebben gestuurd
 - Detailpagina van een wens
-- Sidebar in de overzichtpagina met het recent/laatst gemaakte wensen
-- Sorteren op basis van thema's, oudheid en populariteit
-- Formulier pagina waar je de wens kan maken en versturen
-- Localstorage op het form
+- Een overzicht van de recent gemaakte wensen in de overzichtspagina
+- Filteren op basis van thema's,
+- Gebruikers kunnen sorteren op oudheid, meeste delers, meeste trekkers en meeste helpers.
+- Formulier pagina waar gebruikers een wens kan indienen. 
+- Gegevens worden automatisch opgeslagen terwijl de  gebruiker de wens aan het maken is
 - Vernieuwd design
 
 
@@ -45,4 +46,4 @@ In de brainstormsessie hebben we samen gedacht aan nieuwe functionaliteiten die 
 - Bowser Tech: localstorage op het form en testen op verschillende devices en browsers
 
 ### API
-Voor onze API gaan we een database gebruikers om de dynamische content te bewaren. Wanneer de gebruiker een nieuwe wens publiceert wordt die ook opgeslagen in de database.
+Voor onze API gaan we een database gebruikers om de dynamische content te bewaren. Wanneer de gebruiker een nieuwe wens publiceert, wordt die ook opgeslagen in de database.
