@@ -35,8 +35,6 @@ In de brainstormsessie hebben we samen gedacht aan nieuwe functionaliteiten die 
 - Localstorage op het form
 - Vernieuwd design
 
-## Planning
-NOG INVULLEN
 
 ### Vakken 
 - Progressive Web App, om de applicatie installeerbaar en offline beschikbaar te maken
