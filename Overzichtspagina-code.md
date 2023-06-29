@@ -1,13 +1,19 @@
-### Code
+### Code van de overzichtspagina
+
+<details>
+<summary> <h3>Overzichtspagina<h3></summary>
+<br>
+
+</details> 
+
 <details>
 <summary> <h3>Laatst gemaakte wensen<h3></summary>
 <br>
 
 ## Laatst gemaakte wensen met de data daarbij
-![Laatst gemaakte wens](images/laatst-gemaakte-wensen.png)
+![Laatst gemaakte wens](https://github.com/K3A101/meesterproef-2223/raw/main/images/laatst-gemaakte-wensen.png)
 
 Tijdens de feedbacksessies, is naar voren gekomen om te vermijden om populaire wensen te zien. De kans wordt groot dat populaire wensen populairder worden en de nieuwe wensen blijven in de achtergrond. Wij dachten aan een oplossing om dit te vermijden. Onze oplossing was om aan de bovenkant van de overzichtspagina de drie recente gemaakte wensen te laten zien. Dan is het ook mogelijke om nieuwe en minder populaire wensen te bekijken. Hoe wordt bepaald dat een wens recent gemaakt is kan u bij de gepubliceerde datum en tijd zien. Voor meer duidelijkheid voor dit hebben we een stukje code toegevoegd waar we gaan uitleggen hoe het allemaal in elkaar zit Hieronder hebben we een stukje code gezet waar we kort gaan uitlichten hoe dit functionaliteit in elkaar zit. 
-
 
 ```js
 // De laatst gemaakte wensen
