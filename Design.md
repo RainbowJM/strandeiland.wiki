@@ -18,10 +18,10 @@ Hier is een link van het Figma bestand om het proces van de [overzichtspagina](h
 
 ### Code
 <details>
-<summary>Week 1</summary>
+<summary>Fetch</summary>
 <br>
 
-#### idk
+idk
 
 </details>
 
