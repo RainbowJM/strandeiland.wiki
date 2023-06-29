@@ -8,7 +8,9 @@
 - Laiba Choudhry: [laiba.choudhry@hva.nl](mailto:laiba.choudhry@hva.nl) 
 - Pip Harsveld: [pip.harsveld@hva.nl](mailto:pip.harsveld@hva.nl) 
 - Ine van den Hoven: [ine.van.den.hoven@hva.nl](mailto:ine.van.den.hoven@hva.nl)
+
 ----
+
 ### Mindmap
 ![Meesterproef-3](https://github.com/RainbowJM/strandeiland/assets/90068272/4b576bdd-c8f4-48fb-a827-c916b89ea08c)
 
@@ -23,7 +25,7 @@
 
 ## Achtergrondinformatie
 ### Wie is de opdrachtgever?
-Onze opdrachtgever is Michel Vogler, hij is een IJburg bewoner die CrossmarX heeft opgericht. Hij merkte dat de samenwerking tussen gemeente en bewoners op veel punten verbeterd kan worden, en heeft voor zichzelf als opdracht gesteld om met behulp van digitale platforms te laten zien hoe het beter kan.
+Onze opdrachtgever is Michel Vogler, hij is een IJburg bewoner die CrossmarX heeft opgericht. Hij merkte dat de samenwerking tussen de gemeente en de bewoners op veel punten verbeterd kon worden en heeft zichzelf als opdracht gesteld om met behulp van digitale platforms te laten zien hoe het beter kan.
 
 CrossmarX is het bedrijf dat de techniek levert. Het is een Amsterdams softwarebedrijf dat als missie heeft om automatiseringsprocessen eenvoudiger te maken. Vooral voor de sectoren zorg, cultuur, onderwijs en non-profit dienstverleningen. 
 Verder is er een participatieteam. Het Participatieteam Strandeiland is een team dat bestaat uit IJburg bewoners en ambtenaren van de gemeente Amsterdam. Het participatieteam heeft als taak het bedenken en uitvoeren van de participatietrajecten voor Strandeiland en zo de betrokkenheid van IJburgers bij Strandeiland al in een vroeg stadium van de ontwikkeling te vergroten. 
@@ -45,7 +47,7 @@ Het bedrijf CrossmarX wil een nieuwe functionaliteit toevoegen voor de hallostra
 IJburg krijgt een nieuwe wijk, genaamd Strandeiland. Gemeente Amsterdam wil gaan samenwerken met de bewoners om een groene en duurzame wijk te realiseren. Er is al een platform dat dit doel versterkt genaamd hallostrandeiland.nl. Het is een website waar bewoners een account kunnen maken en posts met elkaar versturen over alle gebeurtenissen op Strandeiland. De reden waarom het nu ingediend wordt is zodat het participatieteam meerdere ideeën kan krijgen voor de nieuwe functionaliteit voor de Hallo Strandeiland community platform.
 
 ## Doelstelling
-De doelstelling van CrossmarX is het samenbrengen van de bewoners in IJburg en de projectleiders van de gemeente Amsterdam. IJburg krijgt een nieuwe wijk en het doel is dat iedereen met een goed idee dit kan delen, dat mensen op elkaars ideeën kunnen reageren, dat de goede ideeën gerealiseerd kunnen worden.
+De doelstelling van CrossmarX is het samenbrengen van de bewoners in IJburg en de projectleiders van de gemeente Amsterdam. IJburg krijgt een nieuwe wijk en het doel is dat iedereen met een goed idee dit kan delen. Mensen kunnen op elkaars ideeën reageren, zodat de goede ideeën gerealiseerd kunnen worden.
 
 ## Oplevering
 Voor dit project moeten we een aantal deliverables inleveren, zowel aan de opdrachtgever als de docenten. In deze debriefing focussen we op wat wij precies aan onze opdrachtgever gaan opleveren. 
@@ -66,12 +68,12 @@ randvoorwaarden meegekregen vanuit het bedrijf / opdrachtgever.
 
 Wat gaan we niet maken:
 - Wij hoeven de website https://hallostrandeiland.nl/ niet opnieuw te bouwen.
-- De opdrachtgever heeft een eigen inlogfunctie, dus we hoeven die niet opnieuw te bouwen
+- De opdrachtgever heeft een eigen inlogfunctie, deze we hoeven niet opnieuw te bouwen
 - De functionaliteit is echt voor gebruikers / bewoners van IJburg. 
 
 Waar moet het project aan voldoen:
 - De functionaliteit voor de gebruikers zijn nieuwe ideeën, wensen of tips kunnen toevoegen aan de website. Bij elk idee moet de gebruiker een titel, afbeelding, categorie en omschrijving kunnen toevoegen.
-- De nieuwe ideeën, wensen of tips kunnen door middel van thema’s gefilterd worden.
+- De nieuwe ideeën, wensen of tips kunnen door middel van thema’s gefilterd worden, maar omdat ze deze techniek al beschikken hoeft het niet technisch te werken.
 - Gebruikers kunnen op elkaars ideeën een reactie plaatsen.
 - Het ontwerp moet voldoen aan de huisstijl (brandboek vanuit de gemeente Amsterdam).
 - De functionaliteit moet de saamhorigheid tussen de bewoners versterken. 
