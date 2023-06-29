@@ -9,11 +9,12 @@ Coding standarts geeft een uniform uiterlijk aan de codes die door verschillende
 * Gebruik het DRY (Don't Repeat Yourself) principe. Automatiseer repetitieve taken wanneer nodig. Hetzelfde stuk code mag niet worden herhaald in het script.
 * Gebruik een hoofdletter voor speciale SQL-woorden en functienamen om ze te onderscheiden van tabel- en kolomnamen.
 * Vermijd lange rijen. Het is voor mensen gemakkelijker om regelblokken te lezen die horizontaal kort en verticaal lang zijn.
-* Alles comments en id's classes (benoemingen) in het Engels.
+* Alle comments en id's classes (benoemingen) in het Engels.
 * Gebruik van camelCase.
-* Structuur javaScript is eerst variabelen, daarna logica, daarna functies.
+* Structuur javaScript zijn eerst variabelen, daarna logica, daarna functies.
 * Alleen gebruik van const en lets
 * Javascript, css en html in modules opdelen.
+* Geen console logjes pushen naar main
 
 
 ## Voordelen van coding standarts:
