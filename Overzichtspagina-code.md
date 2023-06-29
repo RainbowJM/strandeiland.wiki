@@ -510,6 +510,8 @@ Dit is de pagina waar we een for each loop hebben gemaakt waar op de array te it
 ```
 
 </details>
+
+<details>
 <summary> <h3>Filter</h3></summary>
 <br>
 
