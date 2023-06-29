@@ -17,7 +17,7 @@ Coding standarts geeft een uniform uiterlijk aan de codes die door verschillende
 * Geen console logjes pushen naar main
 
 
-## Voordelen van coding standarts:
+## Voordelen van code overeenkomsten:
 * Biedt uniformiteit aan de code die door verschillende ingenieurs is gemaakt.
 * Maakt het maken van herbruikbare code mogelijk.
 * Maakt het gemakkelijker om fouten op te sporen.
