@@ -1,8 +1,34 @@
 ### Code van de overzichtspagina
 
 <details>
-<summary> <h3>Overzichtspagina<h3></summary>
+<summary> <h3>Slogan<h3></summary>
 <br>
+
+![slogan](https://github.com/K3A101/meesterproef-2223/raw/main/images/slogan-onderdeel-v2.png)
+
+
+```html
+
+```
+
+```css
+
+```
+
+</details> 
+
+
+<details>
+<summary> <h3>De wensen<h3></summary>
+<br>
+
+```html
+
+```
+
+```css
+
+```
 
 </details> 
 
@@ -23,9 +49,8 @@ Tijdens de feedbacksessies, is naar voren gekomen om te vermijden om populaire w
     .order("created_at", { ascending: false })
     .limit(3);
 ```
-Ik heb een kopie gemaakt van de wensen thumbnails html en in een nieuwe bestand geplaatst. 
-Zodat ik de rest van de wensen niet verpest. Daarna in de server heb ik een nieuwe variabele gemaakt om data van de `suggestion` op te halen. Ik selecteer alles en ik sorteer de wensen op datum `.created_at` van nieuw naar oud. En ik gebruik de `.limit(3)` methode om de alleen drie laatst gemaakte wensen te laten zien. En als laatste stuur ik de data mee naar de template engine ejs om het te renderen op de pagina.
-
+Met dit functie hierboven hebben we gemaakt in [route.js](https://github.com/RainbowJM/strandeiland/blob/main/routes/route.js). De code zelf is geschreven met Express.js en JavaScript. Eerst worden de opgeslagen wensen vanuit de database gehaald met `.from("suggestion")` en in de `latestSuggestionData` variabel opgeslagen. Om de wensen te sorteren van nieuw naar oud wordt de `.order()` methode gebruikt. Dan wordt alle wensen geselecteerd en gesorteerd op datum met de parameter `created_at`. Om ervoor te zorgen dat er drie recente wensen per keer kan zien, hebben we de functie 
+ `.limit(3)` toegevoegd. Daarna hebben we een object gemaakt waar we de data naar de HTML stuurt om dan de inhoud te tonen aan de gebruikers. 
 ```js
   res.render("index", {
       title: "Wensen",
@@ -36,7 +61,7 @@ Zodat ik de rest van de wensen niet verpest. Daarna in de server heb ik een nieu
     });
 
 ```
-Hier loop ik door de array in en stuurt een object naar de `latest-thumbnail.ejs`partial bestand.
+Dit is de pagina waar we een for each loop hebben gemaakt waar op de array te itereren. 
 
 ```html
 <!-- index.ejs -->
@@ -62,12 +87,9 @@ Hier loop ik door de array in en stuurt een object naar de `latest-thumbnail.ejs
 
 
 
-idk
 
 </details>
-
-<details>
-<summary>Voeg toe</summary>
+<summary> <h3>Filter<h3></summary>
 <br>
 
 idk
