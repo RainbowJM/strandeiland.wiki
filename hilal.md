@@ -108,6 +108,9 @@ router.get("/wens/:id", async (req, res) => {
 ```
 
 #### Html structuur voor detailpage fetch
+Dit is het structuur van de HTML pagina voor de detailpage wens. Wij hebben vanuit de server de content vanuit de database opgehaald en op de pagina weergegeven.
+
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -349,6 +352,8 @@ socket.on("typing", (typing) => {
 ```
 
 #### Html
+Dit is de structuur van de HTML sectie voor het berichten onderdeel.
+
 ```html
  <section id="chat">
                 <h2>Reacties</h2>
@@ -872,6 +877,8 @@ Op de detailpage zijn de trekkers, helpers en delers te zien voor de desbetreffe
 }
 ```
 #### Client side javascript
+Ook hebben we een klein stukje javascript om de boxjes bij delers open te klappen met informatie. Dit gaat met click en hierna word er een class getoggled wie we vervolgens styling meegeven.
+
 ``` js
 const boxes = document.querySelectorAll(".box-click");
 
