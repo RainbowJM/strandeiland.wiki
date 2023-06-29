@@ -463,7 +463,7 @@ Dit is het structuur van de HTML pagina voor de wensen. Wij hebben vanuit de ser
 ## Laatst gemaakte wensen met de data daarbij
 ![Laatst gemaakte wens](https://github.com/K3A101/meesterproef-2223/raw/main/images/laatst-gemaakte-wensen.png)
 
-Tijdens de feedbacksessies, is naar voren gekomen om te vermijden om populaire wensen te zien. De kans wordt groot dat populaire wensen populairder worden en de nieuwe wensen blijven in de achtergrond. Wij dachten aan een oplossing om dit te vermijden. Onze oplossing was om aan de bovenkant van de overzichtspagina de drie recente gemaakte wensen te laten zien. Dan is het ook mogelijke om nieuwe en minder populaire wensen te bekijken. Hoe wordt bepaald dat een wens recent gemaakt is kan u bij de gepubliceerde datum en tijd zien. Voor meer duidelijkheid voor dit hebben we een stukje code toegevoegd waar we gaan uitleggen hoe het allemaal in elkaar zit Hieronder hebben we een stukje code gezet waar we kort gaan uitlichten hoe dit functionaliteit in elkaar zit. 
+Tijdens de feedbacksessies, is naar voren gekomen om te vermijden om populaire wensen te zien. De kans wordt groot dat populaire wensen populairder worden en de nieuwe wensen blijven in de achtergrond. Wij dachten aan een oplossing om dit te vermijden. Onze oplossing was om aan de bovenkant van de overzichtspagina de drie recente gemaakte wensen te laten zien. Dan is het ook mogelijke om nieuwe en minder populaire wensen te bekijken. Hoe wordt bepaald dat een wens recent gemaakt is kan u bij de gepubliceerde datum en tijd zien. Voor meer duidelijkheid voor dit hebben we een stukje code toegevoegd waar we gaan uitleggen hoe het allemaal in elkaar zit Hieronder hebben we een stukje code gezet waar we kort gaan toelichten hoe dit functionaliteit in elkaar zit. 
 
 ```js
 // De laatst gemaakte wensen
@@ -473,7 +473,7 @@ Tijdens de feedbacksessies, is naar voren gekomen om te vermijden om populaire w
     .order("created_at", { ascending: false })
     .limit(3);
 ```
-Met dit functie hierboven hebben we gemaakt in [route.js](https://github.com/RainbowJM/strandeiland/blob/main/routes/route.js). De code zelf is geschreven met Express.js en JavaScript. Eerst worden de opgeslagen wensen vanuit de database gehaald met `.from("suggestion")` en in de `latestSuggestionData` variabel opgeslagen. Om de wensen te sorteren van nieuw naar oud wordt de `.order()` methode gebruikt. Dan wordt alle wensen geselecteerd en gesorteerd op datum met de parameter `created_at`. Om ervoor te zorgen dat er drie recente wensen per keer kan zien, hebben we de functie 
+Met dit functie hierboven hebben we gemaakt in [route.js](https://github.com/RainbowJM/strandeiland/blob/main/routes/route.js). De code is geschreven met Express.js en JavaScript. Eerst worden de opgeslagen wensen vanuit de database gehaald met `.from("suggestion")` en in de `latestSuggestionData` variabel opgeslagen. Om de wensen te sorteren van nieuw naar oud wordt de `.order()` methode gebruikt. Dan wordt alle wensen geselecteerd en gesorteerd op datum met de parameter `created_at`. Om ervoor te zorgen dat er drie recente wensen per keer kan zien, hebben we de functie 
  `.limit(3)` toegevoegd. Daarna hebben we een object gemaakt waar we de data naar de HTML stuurt om dan de inhoud te tonen aan de gebruikers. 
 ```js
   res.render("index", {
@@ -509,13 +509,246 @@ Dit is de pagina waar we een for each loop hebben gemaakt waar op de array te it
                 </li>
 ```
 
-
-
-
 </details>
-<summary> <h3>Filter<h3></summary>
+<summary> <h3>Filter</h3></summary>
 <br>
 
-idk
+De laatste functionaliteit op de wensen overzichtspagina is de filter. De filter is momenteel niet werkend maar wij hebben wel idee bedacht hoe die zou moeten werken. Wanneer de gebruikers de wensen filteren kunnen ze op basis van thema's doen. Dus de gebruiker moet dan op de filter dropdown menu klikken en er komt een vakje met de thema's tevoorschijn. Dan kunnen de gebruiker meerder thema's kiezen en de pagina verandert naar de wensen die deze thema's hebben. Ook kunnen de gebruikers dan hun keuzes wissen en weer een andere thema kiezen of verandert de pagina terug met alle wensen.  Qua code is het momenteel alleen mogelijk om de dropdownmnu te openen en thema's selecteren. Hieronder staat de code die ik heb gebruikt voor de code. 
+
+### HTML voor de filter
+```html
+<fieldset>
+    <ul>
+        <li class="theme-btn" data-filter-target="#theme">
+            <span> <b>Filteren op:</b></span>
+            <span>Thema <i class="fa-solid fa-angle-down"></i></span>
+        </li>
+        <li>
+            <span>Zoek op trefwoord</span>
+            <label for="search">
+                <i class="fa-solid fa-magnifying-glass" style="color: #000000;"></i>
+                <input type="text" name="search" id="search" placeholder="Zoek op treftwoord">
+            </label>
+            
+        </li>
+        <li class="sort-btn" data-filter-target="#sorting">
+            <span>Sorteren op:</span>
+            <span>Meest recente <i class="fa-solid fa-angle-down"></i></span>
+           
+        </li>
+    </ul>
+
+    <section class="filter-content">
+        <article id="theme" data-filter-content>
+            <ul class="theme-filter-items">
+                <% themes.forEach(theme => { %>
+                <li><label><input type="checkbox" name="theme" value="<%= theme.label%>"><span><%= theme.label%></span></label></li>
+                <% }) %>
+                
+            </ul>
+            <button class="filter-theme-results-btn" type="submit" aria-label="toon resultaten">Toon resultaten</button>
+        </article>
+
+    <article id="sorting" data-filter-content>
+        <ul class="sorting-filter-items">
+            <li><label><input type="radio" name="sort" value="recent"><span>Meest Recente</span></label></li>
+            <li><label><input type="radio" name="sort" value="delers"><span>Meest gedeeld</span></label></li>
+            <li><label><input type="radio" name="sort" value="trekkers"><span>Meeste trekkers</span></label></li>
+            <li><label><input type="radio" name="sort" value="helpers"><span>Meeste helpers</span></label></li>
+        </ul>
+    
+        <button class="filter-sort-results-btn" type="submit">Toon resultaten</button>
+    </article>
+
+    </section>
+</fieldset>
+
+```
+
+### CSS voor de filter
+```css
+/**********/
+/* FILTER */
+/**********/
+main form {
+  position: relative;
+  max-width: 75em;
+  margin: 1.25em auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+form fieldset {
+  flex-grow: 2;
+  border: none;
+}
+
+form fieldset>ul {
+  display: flex;
+  gap: 1.25em;
+}
+
+form fieldset>ul li {
+  display: flex;
+  flex-direction: column;
+}
+
+form fieldset>ul li span {
+  display: inline-block;
+}
+
+form fieldset>ul li span:nth-of-type(1) {
+  font-weight: bold;
+  margin-bottom: 0.2em;
+}
+
+form fieldset>ul li span:nth-of-type(2) {
+  background-color: var(--white);
+  padding: 0.5rem 1rem;
+}
+
+form fieldset>ul li span:nth-of-type(2):hover {
+  cursor: pointer;
+}
+
+form fieldset>ul li:nth-of-type(2) label {
+  background-color: var(--white);
+  padding: 0.4rem 1rem;
+  width: fit-content;
+  height: fit-content;
+}
+
+.sort-btn {
+  margin-left: 2em;
+}
+
+input[name="search"] {
+  width: 20em;
+  padding: 0.5em 1em;
+  border: none;
+}
+
+form a {
+  display: inline-block;
+  padding: .5em 1em;
+  background-color: var(--black);
+  color: var(--white);
+}
+
+.filter-content button[type="submit"] {
+  margin-top: 0.5em;
+  background-color: var(--black);
+  color: var(--white);
+  border: none;
+  padding: 1em;
+  width: 100%;
+  text-align: center;
+  font-family: var(--font);
+  font-weight: bold;
+}
+
+.filter-content button[type="submit"]:hover {
+  background-color: var(--blue);
+  cursor: pointer;
+}
+
+form a:hover {
+  background-color: var(--blue);
+}
+
+#sorting,
+#theme {
+  position: absolute;
+  z-index: 2;
+  display: none;
+  width: fit-content;
+  padding: 1em;
+  background-color: var(--white);
+  grid-column: span 2;
+  cursor: pointer;
+}
+
+#theme.show-filter-menu {
+  display: block;
+  transform-origin: top;
+  animation: smooth-dropdown 0.3s ease-in-out both alternate;
+}
+
+#sorting.show-filter-menu {
+  display: block;
+    animation: smooth-dropdown 0.3s ease-in-out both alternate;
+}
+@keyframes smooth-dropdown {
+  from { opacity: 0;}
+  to {opacity: 1;}
+}
+
+.active[data-filter-content] {
+  display: block;
+}
+
+.theme-filter-items {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.625em;
+}
+
+.sorting-filter-items {
+  display: grid;
+  gap: 0.4em;
+}
+
+.theme-filter-items li,
+.sorting-filter-items li {
+  display: flex;
+  background-color: var(--light-grey);
+  width: 100%;
+  height: 100%;
+}
+
+.theme-filter-items input[type="checkbox"],
+.sorting-filter-items input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.theme-filter-items span,
+.sorting-filter-items span {
+  display: inline-block;
+  padding: 0.5em;
+  width: 8.625em;
+}
+
+.theme-filter-items span::first-letter,
+.sorting-filter-items span::first-letter{
+  text-transform: uppercase;
+}
+
+.sorting-filter-items span {
+  width: 20em;
+}
+
+input:checked+span {
+  background-color: var(--black);
+  color: var(--white);
+  padding: 0.5em;
+}
+
+#sorting {
+  transform: translateX(141%);
+}
+
+.close-filter {
+  background-color: none;
+  border: none;
+  font-family: var(--font);
+  text-decoration: underline;
+  line-height: 1.5;
+}
+
+
+
+```
 
 </details>
