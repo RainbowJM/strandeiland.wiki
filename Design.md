@@ -864,18 +864,404 @@ Hier is een link van het Figma bestand om het proces van de [gebruikerspagina](h
 - [x] Gebruikers kunnen de reacties van een gebruiker bij een wens zien
 
 ### Code
+Hier vind je de toelichting van de code van gebruikerspage. 
+De volledige code gebruikerspage vind je in [user.ejs](https://github.com/RainbowJM/strandeiland/blob/main/views/user.ejs), [user.css](https://github.com/RainbowJM/strandeiland/blob/main/public/css/user.css) en [route.js](https://github.com/RainbowJM/strandeiland/blob/main/routes/route.js).
+
 <details>
-<summary>Fetch</summary>
+<summary> <h3>Biografie<h3></summary>
 <br>
 
-idk
+<img width="693" alt="Screenshot 2023-06-29 at 22 09 31" src="https://github.com/RainbowJM/strandeiland/assets/59873140/f84b530e-9597-4f15-a5dd-6b21ae9c87cf">
+Hier wordt de biografie per user getoond. Dit zijn allemaal data die uit de database komen.
 
+### HTML van biografie
+```html
+  <section class="bio">
+            <article>
+                <div class="head">
+                    <div class="image">
+                        <img src="<%= user.image%>" alt="avatar" class="user-avatar" width="100">
+                    </div>
+                    <div class="head-name">
+                        <h1 id="user-name">
+                            <%= user.first_name %>
+                            <%= user.last_name %>
+                        </h1>
+                        <p>
+                            <%= user.bio %>
+                        </p>
+                    </div>
+                </div>
+                <h2>Biografie</h2>
+                <p>Is lid geworden op <%= time %>
+            </p>
+                <p>
+                    <%= user.description %>
+                </p>
+            </article>
+        </section>
+```
+
+
+### CSS 
+```css
+.bio {
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 1.5em;
+}
+
+.bio img {
+  width: 100%;
+  contain: content;
+  background-position: center;
+}
+
+div.head {
+  display: flex;
+  margin-bottom: 1em;
+}
+
+div.head-name {
+  display: flex;
+  flex-direction: column;
+  margin-left: 0.5em;
+  margin-top: 0.9em;
+}
+
+div.image {
+  height: 8em;
+  width: 8em;
+}
+
+img.user-avatar {
+  border-radius: 50%;
+  margin-right: 0.5em;
+  object-fit: cover;
+  aspect-ratio: 1;
+  overflow: hidden;
+  object-position: center;
+}
+
+h1#user-name {
+  background-color: var(--yellow);
+  font-size: 1.5em;
+}
+
+.bio p:nth-of-type(2) {
+  margin: 0 0 0.5em 0;
+}
+
+.bio p:nth-of-type(1) {
+  color: gray;
+  font-size: 0.75em;
+}
+
+.bio article {
+  background-color: var(--white);
+  padding: 4em 2em;
+  border-radius:var(--border-radius-large);
+}
+
+.bio article h2 {
+  color: var(--white);
+  background-color: var(--blue);
+  padding: 0.5em;
+  font-size: 1.2em;
+  text-align: center;
+  display: flex;
+  width: fit-content;
+}
+```
+</details> 
+
+
+<details>
+<summary> <h3>Wensen gemaakt door een gebruiker<h3></summary>
+<br>
+
+<img width="658" alt="Screenshot 2023-06-29 at 22 14 38" src="https://github.com/RainbowJM/strandeiland/assets/59873140/f9cbcbe6-4a94-4b06-a937-e80104a7779b">
+
+Aan de rechterkant boven in, vind je de onderdeel vaan je alle wensen die gemaakt werden door het gebruiker wordt weergegeven.
+Met de naam van de wens en de labels
+Verder zien je ook de trekkers, delers en helpers als icoontjes
+
+### HTML
+```html
+<div id="suggestion">
+                <h2>Wensen van <%= user.first_name %></h2>
+                <h3>Totale wensen: <%= amount %></h3>
+                <ul class="suggestion-items" tabindex="0">
+                    <% suggestions.forEach(suggestion=> { %>
+                    <%- include('./partials/article.ejs', {suggestion: suggestion})%>
+                    <% }) %>
+                </ul>
+            </div>
+```
+
+### CSS
+```css
+#suggestion > h3 {
+  font-size: 1em;
+  margin-top: 3.1em;
+  color: var(--black);
+  font-weight: lighter;
+}
+
+#suggestion > div h2 {
+  font-weight: lighter;
+}
+
+#suggestion ul {
+  margin-top: 0.5em;
+}
+
+#suggestion ul li {
+  padding: 0.5em;
+}
+
+#suggestion ul li div h4 {
+  text-transform: capitalize;
+  font-size: 0.8em;
+  padding: 0.5em;
+  border-radius: 0.5em;
+  width: fit-content;
+  background-color: var(--light-grey);
+  margin-right: 1em;
+}
+
+.suggestion-items img[alt="suggestion-items"] {
+  width: 4.5em;
+  height: 4.5em;
+  background-color: var(--yellow);
+}
+#suggestion .suggestion-items li div .suggestion-label {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2em;
+}
+
+.statistics {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 1.25em;
+  place-items: center;
+}
+.statistics li:nth-of-type(1) img {
+  width: 2em;
+  height: 2em;
+}
+
+.statistics img {
+  width: 32%;
+  border-radius: 0;
+}
+
+.statistics span {
+  font-weight: bold;
+  margin-right: 0.2em;
+}
+ img[alt="ambassador"] {
+  width: 2em;
+  height: 2em;
+}
+```
+</details> 
+
+<details>
+<summary> <h3>Geplaatste reacties<h3></summary>
+<br>
+
+<img width="636" alt="Screenshot 2023-06-29 at 22 24 08" src="https://github.com/RainbowJM/strandeiland/assets/59873140/3405db64-2195-4853-bc49-7db604a7619a">
+
+Hier zie je per gebruiker bij welke wens en wanneer ze een reactie hebben geplaatst.
+Dit is een soort van validatie, om een overzicht te houden van al je reaties.
+
+### HTML
+```html
+<div id="reactions">
+                <h2>Geplaatste reacties</h2>
+                <h3>Totale reacties: 2</h3>
+                <ul>
+                    <li tabindex="0">
+                        <div>
+                            <h3>Middelbare school</h2>
+                                <p>Onderwijs</p>
+                                <p>Ben het ermee eens, ik heb me aangegeven als deler</p>
+                                <p>Geplaatst op 5 juni 2023 om 18:23</p>
+                        </div>
+                    </li>
+                    <li tabindex="0">
+                        <div>
+                            <h3>Openbare vervoer</h2>
+                                <p>Verkeer</p>
+                                <p> Misschien moeten we niet alleen aan trams denken, maar ook bussen en ook metro</p>
+                                <p>op 5 juni 2023 om 18:23</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+```
+
+### CSS
+```css
+#reactions > h3 {
+  font-size: 0.9em;
+  margin-top: 4em;
+  color: var(--black);
+  font-weight: lighter;
+}
+
+#reactions img {
+  width: 4em;
+  height: 4em;
+}
+
+#reactions ul {
+  margin-top: 1em;
+  display: flex;
+  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+#reactions ul li {
+  display: flex;
+  padding: 1em;
+  border-radius: var(--border-radius-medium);
+}
+
+#reactions ul li div h3 {
+  font-weight: bold;
+}
+
+#reactions ul li div p:nth-of-type(1) {
+  font-size: 0.8em;
+  padding: 0.5em;
+  border-radius: var(--border-radius-small);
+  width: fit-content;
+  background-color: var(--light-grey);
+}
+
+#helpers ul li div h3 {
+  font-weight: bold;
+}
+
+#reactions ul li div p:nth-of-type(2) {
+  font-size: var(--font);
+  margin: 0.5em 0;
+  width: 100%;
+  word-wrap: break-word;
+}
+```
 </details>
 
 <details>
-<summary>Voeg toe</summary>
+<summary> <h3>Fetchen van data<h3></summary>
 <br>
 
-idk
+Deze hele pagina, is een pagina die z'n data uit een database haalt via een API.
+Via de server file wordt dat gefetch en op basis van Id gecheckt of de data klopt met de id die wordt gegeven.
+Als dit allemaal klopt wordt de data dan verstuurt naar de client-side en in de html/ejs gezet.
 
+De data wordt op gehaald door gebruik te maken van de functies die `supabes` biedt.
+In de url heb je de request parameter die dan wordt ge check, of het equal is aan de data die binnen komt.
+Als het equal si wordt die data dan gezet in een variable. 
+En hiermee gaa je aan de slag.
+
+Verder wordt de data van datum ook formaat naar Nederlandse formaat van vertonen van datum en tijd.
+Er wordt per suggestion die hoor bij die persoon, gekeken wat zijn de label die bij die wens hoort. 
+Aan het eind wordt dit allemaal gestuurd naar de ejs.
+
+### JS
+```js
+router.get("/user/:first_name", async (req, res) => {
+  const firstName = req.params.first_name;
+  const { data: userData, error: userError } = await supabase
+    .from("resident")
+    .select()
+    .eq("first_name", firstName)
+    .single();
+
+  let defaultTime = userData.created_at;
+  let date = new Date(defaultTime).toLocaleDateString("nl-NL", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+
+  const { data: residentSuggestionData, residentSuggestionError } =
+    await supabase.from("resident_suggestion").select();
+
+  const { data: suggestionData, suggestionError } = await supabase
+    .from("suggestion")
+    .select();
+
+  let int = 0;
+  let listSuggestions = [];
+  let theme = [];
+  for (const suggestion of suggestionData) {
+    for (const residentSuggestion of residentSuggestionData) {
+      if (suggestion.id === residentSuggestion.suggestion_id) {
+        if (userData.id === residentSuggestion.resident_id) {
+          int++;
+          listSuggestions.push(suggestion);
+        }
+      }
+    }
+  }
+
+  const { data: themeData, themeError } = await supabase.from("theme").select();
+
+  const { data: suggestionThemeData, suggestionThemeError } = await supabase
+    .from("suggestion_theme")
+    .select();
+
+  for (const suggestion of listSuggestions) {
+    let relatedThemes = [];
+    for (const ts of suggestionThemeData) {
+      if (ts.suggestionId === suggestion.id) {
+        relatedThemes.push(ts);
+      }
+    }
+    label = []
+    for (const relatedTheme of relatedThemes) {
+      for (const theme of themeData) {
+        if (relatedTheme.themeId === theme.id) {
+          label.push(theme.label);
+        }
+      }
+    }
+    suggestion.theme = label;
+  }
+  if (
+    userError ||
+    residentSuggestionError ||
+    suggestionError ||
+    themeError ||
+    suggestionThemeError
+  ) {
+    console.error(
+      "Error:",
+      userError ||
+        residentSuggestionError ||
+        suggestionError ||
+        themeError ||
+        suggestionThemeError
+    );
+  } else {
+    res.render("user", {
+      title: "Gebruiker",
+      user: userData,
+      time: date,
+      amount: int,
+      suggestions: listSuggestions,
+    });
+  }
+});
+
+```
 </details>
+
