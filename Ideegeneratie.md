@@ -40,7 +40,7 @@ NOG INVULLEN
 
 ### Vakken 
 - Progressive Web App, om de applicatie installeerbaar en offline beschikbaar te maken
-- Web App from scratch: 
+- Web App from scratch: Data uit de API (database) halen, code in modules schrijven
 - HCD: Wekelijkst testen met de klant en ithereren
 - Css to the rescue: Animaties, nieuwe dev tools, clean css
 - Real time web: de chat/berichten functie die we willen toevoegen op elke detailpage 
