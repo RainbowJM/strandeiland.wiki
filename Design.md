@@ -25,6 +25,14 @@ idk
 
 </details>
 
+<details>
+<summary>Voeg toe</summary>
+<br>
+
+idk
+
+</details>
+
 ***
 
 ## Wens detailpagina
@@ -40,6 +48,23 @@ Hier is een link van het Figma bestand om het proces van de [detailpagina](https
 - [x] Gebruikers kunnen realtime berichten sturen naar elkaar
 - [x] Gebruikers kunnen het aantal reacties per wens zien 
 - [x] Gebruikers kunnen de thema's per wens zien
+
+### Code
+<details>
+<summary>Fetch</summary>
+<br>
+
+idk
+
+</details>
+
+<details>
+<summary>Voeg toe</summary>
+<br>
+
+idk
+
+</details>
 
 ***
 
@@ -63,6 +88,23 @@ Hier is een link van het Figma bestand om het proces van de [formulier pagina](h
 - [x] De gebruiker kan een afbeelding uploaden vanuit een link en het ook terug zien
 - [x] De gebruiker kan een afbeelding uploaden door een bestand te selecteren
 
+### Code
+<details>
+<summary>Fetch</summary>
+<br>
+
+idk
+
+</details>
+
+<details>
+<summary>Voeg toe</summary>
+<br>
+
+idk
+
+</details>
+
 ***
 
 ## Gebruikerspagina
@@ -79,3 +121,20 @@ Hier is een link van het Figma bestand om het proces van de [gebruikerspagina](h
 - [x] Gebruikers kunnen gebruikers biografie lezen
 - [x] Gebruikers kunnen zien welke wensen de gebruiker heeft gemaakt
 - [x] Gebruikers kunnen de reacties van een gebruiker bij een wens zien
+
+### Code
+<details>
+<summary>Fetch</summary>
+<br>
+
+idk
+
+</details>
+
+<details>
+<summary>Voeg toe</summary>
+<br>
+
+idk
+
+</details>
