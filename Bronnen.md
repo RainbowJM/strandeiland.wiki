@@ -54,3 +54,14 @@
 - API | Supabase. (n.d.). https://supabase.com/dashboard/project/yyufywjwwwmgfjmenluv/api
 - Magdalena, J. (2023, June 16). Unleashing the Power of Supabase: Your Ultimate Guide to Modern Database Development With Express. Medium. https://medium.com/@jevona.magdalena/unleashing-the-power-of-supabase-your-ultimate-guide-to-modern-database-development-with-express-872dbb3b6e
 - Service Worker API - Web APIs | MDN. (2023, April 13). https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
+Mozilla Developer Network. (z.d.). CSS @media/prefers-reduced-motion. Geraadpleegd van https://developer.mozilla.org/nl/docs/Web/CSS/@media/prefers-reduced-motion
+- Mozilla Developer Network. (z.d.). CSS background-position. Geraadpleegd van https://developer.mozilla.org/nl/docs/Web/CSS/background-position
+- Mozilla Developer Network. (z.d.). CSS border-top-left-radius. Geraadpleegd van https://developer.mozilla.org/nl/docs/Web/CSS/border-top-left-radius
+- Mozilla Developer Network. (z.d.). CSS contain. Geraadpleegd van https://developer.mozilla.org/nl/docs/Web/CSS/contain
+- YouTube. (Jaar, Maand Dag). Titel van de video [Video]. Geraadpleegd van https://www.youtube.com/watch?v=ZVug65gW-fc
+- Shooft. (z.d.). CSS Filter: Desaturate Example [CodePen]. Geraadpleegd van https://codepen.io/shooft/pen/xxVmpEP?editors=0110
+- Stack Overflow. (Jaar, Maand Dag). Verander kleur van de laatste letter. Geraadpleegd van https://stackoverflow.com/questions/15441742/change-last-letter-color
+- Stack Overflow. (Jaar, Maand Dag). Command not found na npm install in Zsh. Geraadpleegd van https://stackoverflow.com/questions/12743928/command-not-found-after-npm-install-in-zsh
+- Mozilla Developer Network. (z.d.). CSS filter. Geraadpleegd van https://developer.mozilla.org/nl/docs/Web/CSS/filter
+- npm. (z.d.). lodash. Geraadpleegd van https://www.npmjs.com/package/lodash
+- Mozilla Developer Network. (z.d.). CSS box-sizing. Geraadpleegd van https://developer.mozilla.org/nl/docs/Web/CSS/box-sizing
