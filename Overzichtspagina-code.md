@@ -1,5 +1,5 @@
 ### Code van de overzichtspagina
-Hier gaan we de code van de overzichtspagina toelichten. De volledige code voor de overzichtspagina kun je in de suggestions.css en suggestions.ejs bestand vinden
+Hier gaan we de code van de overzichtspagina toelichten. De volledige code voor de overzichtspagina kun je in de [suggestions.css](https://github.com/RainbowJM/strandeiland/blob/main/public/css/suggestions.css) en [index.ejs](https://github.com/RainbowJM/strandeiland/blob/main/views/index.ejs) bestand vinden.
 
 <details>
 <summary> <h3>Slogan<h3></summary>
@@ -147,16 +147,8 @@ Hieronder we de een stuk code geplaatst hoe het allemaal in elkaar zit. De volle
 
 ![Wens aanmaak knop](https://github.com/K3A101/meesterproef-2223/raw/main/images/microinteractie-btn.png)
 
- Aan de rechterkant van dit component is er een vakje met daarin een subtitel en een vraag die stelt:'Wil je bijdragen aan een duurzame, groen en sociaal Strandeiland?' De bedoeling hiermee was de gebruikers aanmoedigen om een wens te gaan maken en hun bijdrage geven voor de ontwikkeling 
-De bovenste onderdeel bestaat een hero afbeelding en een slogan. De bedoeling was om de gebruiker context te geven op wat de webpagina is.Dus mensen moet kunnen weten dat hier kan je wensen van anderen bekijken en kan je zelf een wens voor Strandeiland posten. In de eerste versie was het niet helemaal duidelijk wat de doel van de pagina was. Daarom heb ik een tweede versie gemaakt.
-
-```html
-
-```
-
-```css
-
-```
+ Aan de rechterkant van dit component is er een vakje met daarin een subtitel en een vraag die stelt:'Wil je bijdragen aan een duurzame, groen en sociaal Strandeiland?' De bedoeling hiermee was de gebruikers aanmoedigen om een wens te gaan maken en hun bijdrage geven voor de ontwikkeling van Strandeiland.
+Wanneer de gebruiker naar de `maak zelf een wens ` knop klikt, worden ze doorgestuurd naar een pagina waar je de wens kan maken.
 
 </details> 
 
