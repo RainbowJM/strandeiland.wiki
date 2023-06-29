@@ -126,7 +126,7 @@ Bij de formulier pagina, kan de gebruiker terecht komen om een wens aan te maken
 Als je meer over de gebruikerspagina wil lezen kun je in de [productbiografie](https://github.com/laibaaac/meesterproef-2223) kijken.
 
 
-<img width="1300" alt="Schermafbeelding 2023-06-28 om 15 17 47" src="hhttps://github.com/RainbowJM/strandeiland/assets/94360732/7af58be7-91bd-4b42-8b6e-fc969432801d">
+![5dc2a675-4415-4bd9-adf5-a41567a9fdae](https://github.com/RainbowJM/strandeiland/assets/94360732/314a65f4-4f1f-42b3-a61d-482d599753d3)
 
 <img width="1300" alt="Schermafbeelding 2023-06-28 om 15 17 47" src="https://github.com/RainbowJM/strandeiland/assets/94360732/a1b6dfe5-5358-482c-a2a6-27a6270c1096">
 
