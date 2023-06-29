@@ -125,7 +125,8 @@ idk
 Bij de formulier pagina, kan de gebruiker terecht komen om een wens aan te maken. De gebruiker maakt een wens aan voor veranderingen in strandeiland. De wensen worden naar de database verstuurt en die worden weer vertoond in de overzicht pagina. 
 Als je meer over de gebruikerspagina wil lezen kun je in de [productbiografie](https://github.com/laibaaac/meesterproef-2223) kijken.
 
-<img width="1300" alt="Schermafbeelding 2023-06-28 om 15 17 39" src="https://github.com/RainbowJM/strandeiland/assets/94360732/de8a8dd1-d022-44b9-aa17-fd8c5a6ae5e6">
+
+<img width="1300" alt="Schermafbeelding 2023-06-28 om 15 17 47" src="hhttps://github.com/RainbowJM/strandeiland/assets/94360732/7af58be7-91bd-4b42-8b6e-fc969432801d">
 
 <img width="1300" alt="Schermafbeelding 2023-06-28 om 15 17 47" src="https://github.com/RainbowJM/strandeiland/assets/94360732/a1b6dfe5-5358-482c-a2a6-27a6270c1096">
 
