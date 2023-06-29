@@ -871,5 +871,16 @@ Op de detailpage zijn de trekkers, helpers en delers te zien voor de desbetreffe
   border: none;
 }
 ```
+#### Client side javascript
+``` js
+const boxes = document.querySelectorAll(".box-click");
+
+boxes.forEach((box) => {
+  box.addEventListener("click", function () {
+    const boxElement = box.querySelector(".box");
+    boxElement.classList.toggle("show");
+  });
+});
+```
 
 </details>
