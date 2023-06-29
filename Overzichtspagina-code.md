@@ -1,4 +1,5 @@
 ### Code van de overzichtspagina
+Hier gaan we de code van de overzichtspagina toelichten. De volledige code voor de overzichtspagina kun je in de suggestions.css en suggestions.ejs bestand vinden
 
 <details>
 <summary> <h3>Slogan<h3></summary>
@@ -7,7 +8,7 @@
 ![slogan](https://github.com/K3A101/meesterproef-2223/raw/main/images/slogan-onderdeel-v2.png)
 Helemaal bovenaan van de pagina heb je een banner met daarin een slogan en een button die de gebruiker verwijst naar het formulier waar je een wens kan indienen. De bedoeling van dit banner was om de gebruikers een beeld kan geven dat ze op deze pagina de wensen voor Strandeiland kunnen bekijken. We hebben bij de slogan een CSS-animatie gemaakt om de aandacht van de gebruikers te trekken en om speelse sfeer te creëren.
 
-Hieronder we de code geplaatst hoe het allemaal in elkaar zit.
+Hieronder we de een stuk code geplaatst hoe het allemaal in elkaar zit. De volledige code kunnen in suggestions.css en s
 
 ### HTML van de slogan en de banner
 ```html
