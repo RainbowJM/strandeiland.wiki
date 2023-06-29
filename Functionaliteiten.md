@@ -1,5 +1,5 @@
 ## Moscow
-![moscow](https://github.com/Hilal-Tapan/meesterproef-2223/blob/main/docs/img/MOSCOW.png)
+![moscow](https://github.com/Hilal-Tapan/meesterproef-2223/blob/main/docs/img/MOSCOW-goede.png)
 
 ## Vernieuwd design
 Het huidige design van Strandeiland hebben we vernieuwd! We hadden veel feedback gekregen over de huidige huisstijl van testers, dus wij vonden het belangrijk om hiernaar te luisteren. Ook waren we vrij om de huidige stijl aan te passen mochten we dit nodig vinden. Hierdoor hebben we wat kleine aanpassingen gemaakt. We hebben een toevoeging gedaan van wat organischere vormen. Ook hebben we een blauwe tint toegevoegd aan de huisstijl. Deze designs zijn te vinden in de Wiki en op de live site!
