@@ -157,11 +157,300 @@ Wanneer de gebruiker naar de `maak zelf een wens ` knop klikt, worden ze doorges
 <summary> <h3>De wensen<h3></summary>
 <br>
 
-```html
+![Wensen](https://github.com/K3A101/meesterproef-2223/raw/main/images/thumbnails-dezelfde-height.png)
+Op de wensen overzichtspagina kan de gebruiker verschillende wensen van anderen bekijken en lezen. Ze kunnen al een beeld krijgen waarover de wens gaat, want elke wens hebben een foto, een titel, de bijbehorende thema's en een preview van de wens beschrijving. Onderaan kan de gebruiker het aantal trekkers, helpers en delers zien die op de wens hebben gereageerd. Voor de lay-out hebben we CSS-grid gebruikt om de wensen in vier kolommen te verdelen. Met de grid is het handiger omdat je kan de ruimte benutten en zoveel mogelijk wensen laten zien. 
+
+#### Hoe word de dat opgehaald?
+In de server hebben we een functie geschreven hoe we de data vanuit de database ophalen. We moet per tabel een variabele maken om de data op te slaan. Dus voor de wensen hebben we de wensen informatie `suggestion` opgehaald, de thema's `themes` en de gebruikers `resident`. Daarna wordt de opgehaalde data naar de HTML gestuurd om de content te tonen. 
+
+### Data vanuit de database ophalen voor de wensen
+```javascript
+router.get("/", async (req, res) => {
+  const { data: themeData, themeError } = await supabase.from("theme").select();
+  const { data: themeSuggestions, themeSuggestionsError } = await supabase
+    .from("suggestion_theme")
+    .select();
+  const { data: suggestionsData, error: suggestionsError } = await supabase
+    .from("suggestion")
+    .select();
+  const { data: latestSuggestionsData, latestSuggestionsError } = await supabase
+    .from("suggestion")
+    .select()
+    .order("created_at", { ascending: false })
+    .limit(3);
+  const { count, error } = await supabase
+    .from("suggestion")
+    .select("*", { count: "exact", head: true });
+  const { data: residentSuggestionData, residentSuggestionError } =
+    await supabase.from("resident_suggestion").select();
+  const { data: residentData, residentError } = await supabase
+    .from("resident")
+    .select();
+
+  for (const latestSuggestion of latestSuggestionsData) {
+    for (const residentSuggestion of residentSuggestionData) {
+      if (latestSuggestion.id === residentSuggestion.suggestion_id) {
+        for (const resident of residentData) {
+          if (resident.id === residentSuggestion.resident_id) {
+            latestSuggestion.amb = resident;
+          }
+        }
+      }
+    }
+  }
+
+  function shuffleArray(array) {
+    for (let i = array.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [array[i], array[j]] = [array[j], array[i]];
+    }
+  }
+
+  const suggestionsWithThemes = [];
+  for (let i = 0; i < suggestionsData.length; i++) {
+    const suggestion = suggestionsData[i];
+    const themeIds = [];
+    for (let j = 0; j < themeSuggestions.length; j++) {
+      const item = themeSuggestions[j];
+      if (item.suggestionId === suggestion.id) {
+        themeIds.push(item.themeId);
+      }
+    }
+    const themes = [];
+    for (let k = 0; k < themeIds.length; k++) {
+      const themeId = themeIds[k];
+      let theme = null;
+      for (let l = 0; l < themeData.length; l++) {
+        const item = themeData[l];
+        if (item.id === themeId) {
+          theme = item;
+          break;
+        }
+      }
+      if (theme) {
+        themes.push(theme.label);
+      }
+    }
+    suggestionsWithThemes.push({
+      ...suggestion,
+      themes: themes,
+    });
+  }
+
+  const latestsuggestionsWithThemes = [];
+  for (let i = 0; i < latestSuggestionsData.length; i++) {
+    const suggestion = latestSuggestionsData[i];
+    const themeIds = [];
+    for (let j = 0; j < themeSuggestions.length; j++) {
+      const item = themeSuggestions[j];
+      if (item.suggestionId === suggestion.id) {
+        themeIds.push(item.themeId);
+      }
+    }
+    const themes = [];
+    for (let k = 0; k < themeIds.length; k++) {
+      const themeId = themeIds[k];
+      let theme = null;
+      for (let l = 0; l < themeData.length; l++) {
+        const item = themeData[l];
+        if (item.id === themeId) {
+          theme = item;
+          break;
+        }
+      }
+      if (theme) {
+        themes.push(theme.label);
+      }
+    }
+    latestsuggestionsWithThemes.push({
+      ...suggestion,
+      themes: themes,
+    });
+  }
+  
+
+  shuffleArray(suggestionsWithThemes);
+
+  if (
+    themeError ||
+    suggestionsError ||
+    latestSuggestionsError ||
+    themeSuggestionsError
+  ) {
+    console.error(
+      "Error:",
+      themeError ||
+        suggestionsError ||
+        latestSuggestionsError ||
+        themeSuggestionsError
+    );
+  } else {
+    res.render("index", {
+      title: "Wensen",
+      themes: themeData,
+      suggestions: suggestionsWithThemes,
+      latestSuggestions: latestsuggestionsWithThemes,
+      totalSuggestions: count,
+    });
+  }
+});
 
 ```
+### HTML structuur voor de wensen
+Dit is het structuur van de HTML pagina voor de wensen. Wij hebben vanuit de server de content vanuit de database opgehaald en op de pagina weergeeft. 
 
+```html
+<section class="thumbnail-container">
+    <figure>
+        <img loading="lazy" src="<%= suggestion.image %>"
+            alt="Wens afbeelding"
+            width="100" height="200">
+            
+    </figure>
+
+    <a href="/wens/<%= suggestion.id %>">
+        <article>
+            <ul class="suggestion-themes">
+                 <% suggestion.themes.forEach(theme => { %>          
+                    <li><%=theme%></li>
+                 <% }) %>
+            </ul>
+
+
+            <ul class="user-info">
+                <li>Pieter van der baas</li>
+                <li><%= suggestion.created_at%></li>
+            </ul>
+
+            <h2><%= suggestion.title%></h2>
+            <p><%= suggestion.description%></p>
+
+            <ul class="statistics">
+                <li>  <img src="../../images/trekkers.svg" alt="trekkers" width="100" height="40"> <span>5</span></li>
+                <li><i class="fa-regular fa-handshake fa-lg" style="color: #000000;"></i> <span>2</span></li>
+                <li><i class="fa-regular fa-thumbs-up fa-lg" style="color: #000000;"></i><span><%= suggestion.amount_vote%></span></li>
+            </ul>
+        </article>
+    </a>
+</section>
+```
+### De css voor de wensen
 ```css
+
+/***************************/
+/*  SUGGESTIONS THUMBNAILS */
+/***************************/
+
+.thumbnail-container {
+  background-color: var(--white);
+  border-radius: var(--border-radius-medium);
+}
+
+.thumbnail-container img {
+  width: 100%;
+  border-radius: var(--border-radius-medium);
+}
+
+.thumbnail-container figure {
+  position: relative;
+  height: 15.625em;
+  background-color: var(--yellow);
+  border-radius: var(--border-radius-medium);
+}
+
+.thumbnail-container figcaption {
+  background-color: var(--yellow);
+  color: var(--black);
+  position: absolute;
+  top: 1em;
+  left: 1em;
+  padding: 0.3em;
+  font-weight: bold;
+}
+
+.user-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.user-info li:nth-child(2) {
+  text-align: right;
+}
+
+.thumbnail-container article {
+  padding: 1em;
+  color: var(--black);
+  background-color: var(--white);
+  transform: translateY(-18%);
+  border-radius: var(--border-radius-medium);
+}
+
+.thumbnail-container article p {
+  position: relative;
+  height: 8em;
+  overflow: hidden;
+}
+
+.thumbnail-container article p::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: linear-gradient(transparent 10px, var(--white));
+}
+
+.thumbnail-container article h2 {
+    height: 4em;
+  font-size: 1.5em;
+  width: 100%;
+  font-weight: 700;
+  margin: 0.5em 0;
+}
+
+.statistics {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 1.25em;
+  place-items: center;
+}
+
+.statistics li {
+  text-align: center;
+  display: flex;
+  align-items: center;
+}
+
+.statistics img {
+  width: 32%;
+  border-radius: 0;
+  margin-left: 1em;
+}
+
+.statistics span {
+  margin-left: 0.2em;
+}
+
+.suggestion-themes {
+  margin: 0.5em 0;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 0.5em;
+  font-size: .9em;
+  flex-direction: row;
+}
+
+.suggestion-themes li {
+  background-color: var(--light-grey);
+  padding: 0.5em;
+  border-radius: 0.5em;
+}
+
+.suggestion-themes li::first-letter {
+  text-transform: uppercase;
+}
 
 ```
 
