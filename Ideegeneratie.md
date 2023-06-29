@@ -15,6 +15,7 @@ Ons prototype wordt gebaseerd op de huisstijl van Hallo Strandeiland gemaakt doo
 - trekkers
 - helpers
 - delers
+
 Ze kunnen zien hoeveel mensen de wens supporten en kunnen ervoor kiezen om zelf ook mee te helpen. Verder word een chat opgesteld waar bewoners realtime berichten kunnen sturen naar elkaar. 
 
 
