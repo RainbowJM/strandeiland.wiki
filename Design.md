@@ -18,8 +18,61 @@ Hier is een link van het Figma bestand om het proces van de [overzichtspagina](h
 
 ### Code
 <details>
-<summary>Fetch</summary>
+<summary>Laatst gemaakte wensen</summary>
 <br>
+
+## Laatst gemaakte wensen met de data daarbij
+![Laatst gemaakte wens](images/laatst-gemaakte-wensen.png)
+
+In een van ons gesprek met de opdrachtgever heeft hij aangegeven dat hij wil niet de populaire wensen zien want dan blijven ze populair.En andere wensen hebben geen kans om naar voren te komen.  Dus wij dachten om in plaats daarvan de laatst gemaakte wensen te laten zien. Dan hebben nieuwe wensen ook een kans om naar voren te komen.
+Hoe zie je dat de wensen nieuw zijn? Dat zie je aan de datum. De datum wordt ook opgeslagen in de database. Dus ik haal de datum op vanuit de database en ik sorteer de wensen op datum. De laatst gemaakte wensen komen dan bovenaan te staan. 
+
+```js
+// De laatst gemaakte wensen
+  const { data: latestSuggestionsData, latestSuggestionsError } = await supabase
+    .from("suggestion")
+    .select()
+    .order("created_at", { ascending: false })
+    .limit(3);
+```
+Ik heb een kopie gemaakt van de wensen thumbnails html en in een nieuwe bestand geplaatst. 
+Zodat ik de rest van de wensen niet verpest. Daarna in de server heb ik een nieuwe variabele gemaakt om data van de `suggestion` op te halen. Ik selecteer alles en ik sorteer de wensen op datum `.created_at` van nieuw naar oud. En ik gebruik de `.limit(3)` methode om de alleen drie laatst gemaakte wensen te laten zien. En als laatste stuur ik de data mee naar de template engine ejs om het te renderen op de pagina.
+
+```js
+  res.render("index", {
+      title: "Wensen",
+      themes: themeData,
+      suggestions: suggestionsData,
+      totalSuggestions: count,
+      latestSuggestions: latestSuggestionsData,
+    });
+
+```
+Hier loop ik door de array in en stuurt een object naar de `latest-thumbnail.ejs`partial bestand.
+
+```html
+<!-- index.ejs -->
+ <h2>Bekijk de laatst gemaakte wensen</h2>
+      <section class="latest-ideas">
+        <% latestSuggestions.forEach(suggestion=> { %>
+          <%-include('./partials/latest-thumbnail.ejs',{suggestion: suggestion})%>
+            <% }) %>
+      </section>
+
+<!-- latest-thumbnails -->
+      <li>
+                    <%= (new Date(suggestion.created_at)).toLocaleString("nl-NL", {
+      day: "numeric",
+      month: "short",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+     
+    })%>
+                </li>
+```
+
+
 
 idk
 
