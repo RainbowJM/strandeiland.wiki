@@ -23,7 +23,7 @@ Ze kunnen zien hoeveel mensen de wens ondersteunen en kunnen ervoor kiezen om ze
 ![brainstorming](https://github.com/RainbowJM/strandeiland/assets/90068272/ef212918-becc-4520-9a14-97c778d7043a)
 In de brainstormsessie hebben we samen gedacht aan nieuwe functionaliteiten die we kunnen toevoegen en hoe we dit project gaat aanpakken.  
 
-### Nieuwe functionaliteiten
+### Functionaliteiten
 - Realtime reacties kunnen sturen
 - Applicatie installeerbaar maken
 - Overzichtspagina van alle wensen
