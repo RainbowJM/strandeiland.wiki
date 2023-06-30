@@ -1824,6 +1824,67 @@ router.get("/form", async (req, res) => {
 
 </details>
 
+<details>
+<summary>Localstorage</summary>
+<br>
+Het data opslaan in de localstorage is ook een feature die ik heb geimplementeerd. Tijdens het invullen van het formulier, als de gebruiker perongeluk op refresh klikt, dan kan alles weg zijn. Hiervoor sla ik de data in de localstorage op. 
+Dit keer neemt de code plaats in mijn script.js. 
+
+
+```javascript
+
+if (localStorage.getItem(localStorageKey)) {
+  const savedFormData = JSON.parse(localStorage.getItem(localStorageKey));
+
+  if (titleInput) {
+    titleInput.value = savedFormData.title;
+  }
+  if (descriptionTextarea) {
+    descriptionTextarea.value = savedFormData.description;
+  }
+  if (themeCheckboxes) {
+    themeCheckboxes.forEach((checkbox) => {
+      checkbox.checked = savedFormData.themes.includes(checkbox.value);
+    });
+  }
+  if (imageLinkInput) {
+    imageLinkInput.value = savedFormData.imageLink;
+    imagePreview.innerHTML = `<img src="${savedFormData.imageLink}" alt="">`;
+  }
+  if (fileInput) {
+    selectedFileName.textContent = savedFormData.file
+      ? savedFormData.file.name
+      : "Geen bestand geselecteerd";
+    customImagePreview.innerHTML = savedFormData.file
+      ? `<img src="${URL.createObjectURL(
+          savedFormData.file
+        )}" alt="Selected Image">`
+      : "";
+  }
+}
+
+function saveFormData() {
+  const formData = {
+    title: titleInput.value,
+    description: descriptionTextarea.value,
+    themes: [],
+    imageLink: imageLinkInput.value,
+    file: fileInput.files[0],
+  };
+
+  if (themeCheckboxes) {
+    themeCheckboxes.forEach((checkbox) => {
+      if (checkbox.checked) {
+        formData.themes.push(checkbox.value);
+      }
+    });
+  }
+  localStorage.setItem(localStorageKey, JSON.stringify(formData));
+}
+```
+</details>
+
+
 
 ***
 
