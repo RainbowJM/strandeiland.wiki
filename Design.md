@@ -17,16 +17,16 @@ Hier is een link van het Figma bestand om het proces van de [overzichtspagina](h
 - [x] Gebruikers kunnen de laatst gemaakte wensen zien
 
 ### Code van de overzichtspagina
-Hier gaan we de code van de overzichtspagina toelichten. De volledige code voor de overzichtspagina kun je in de [suggestions.css](https://github.com/RainbowJM/strandeiland/blob/main/public/css/suggestions.css) en [index.ejs](https://github.com/RainbowJM/strandeiland/blob/main/views/index.ejs) bestand vinden.
+Hier gaan we de code van de overzichtspagina toelichten. De volledige code voor de overzichtspagina kun je in het[suggestions.css](https://github.com/RainbowJM/strandeiland/blob/main/public/css/suggestions.css) en [index.ejs](https://github.com/RainbowJM/strandeiland/blob/main/views/index.ejs) bestand vinden.
 
 <details>
 <summary> <h3>Slogan<h3></summary>
 <br>
 
 ![slogan](https://github.com/K3A101/meesterproef-2223/raw/main/images/slogan-onderdeel-v2.png)
-Helemaal bovenaan van de pagina heb je een banner met daarin een slogan en een button die de gebruiker verwijst naar het formulier waar je een wens kan indienen. De bedoeling van dit banner was om de gebruikers een beeld kan geven dat ze op deze pagina de wensen voor Strandeiland kunnen bekijken. We hebben bij de slogan een CSS-animatie gemaakt om de aandacht van de gebruikers te trekken en om speelse sfeer te creëren.
+Helemaal bovenaan van de pagina heb je een banner met daarin een slogan en een button die de gebruiker verwijst naar het formulier waar je een wens kan indienen. De bedoeling van de banner was om de gebruikers een beeld te geven dat ze op deze pagina de wensen voor Strandeiland kunnen bekijken. We hebben bij de slogan een CSS-animatie gemaakt om de aandacht van de gebruikers te trekken en om speelse sfeer te creëren.
 
-Hieronder we de een stuk code geplaatst hoe het allemaal in elkaar zit. De volledige code kunnen in suggestions.css en s
+Hieronder hebben we de een stuk code geplaatst hoe het allemaal in elkaar zit. De volledige code kunnen in suggestions.css.
 
 ### HTML van de slogan en de banner
 ```html
@@ -158,14 +158,11 @@ Hieronder we de een stuk code geplaatst hoe het allemaal in elkaar zit. De volle
     transform: rotate(-8deg);
   }
 }
-
-
-
 ```
 
 ![Wens aanmaak knop](https://github.com/K3A101/meesterproef-2223/raw/main/images/microinteractie-btn.png)
 
- Aan de rechterkant van dit component is er een vakje met daarin een subtitel en een vraag die stelt:'Wil je bijdragen aan een duurzame, groen en sociaal Strandeiland?' De bedoeling hiermee was de gebruikers aanmoedigen om een wens te gaan maken en hun bijdrage geven voor de ontwikkeling van Strandeiland.
+Aan de rechterkant van dit component is er een vakje met daarin een subtitel en een vraag die stelt:'Wil je bijdragen aan een duurzame, groen en sociaal Strandeiland?' De bedoeling hiermee was de gebruikers aanmoedigen om een wens te gaan maken en hun bijdrage geven voor de ontwikkeling van Strandeiland.
 Wanneer de gebruiker naar de `maak zelf een wens ` knop klikt, worden ze doorgestuurd naar een pagina waar je de wens kan maken.
 
 </details> 
@@ -176,7 +173,7 @@ Wanneer de gebruiker naar de `maak zelf een wens ` knop klikt, worden ze doorges
 <br>
 
 ![Wensen](https://github.com/K3A101/meesterproef-2223/raw/main/images/thumbnails-dezelfde-height.png)
-Op de wensen overzichtspagina kan de gebruiker verschillende wensen van anderen bekijken en lezen. Ze kunnen al een beeld krijgen waarover de wens gaat, want elke wens hebben een foto, een titel, de bijbehorende thema's en een preview van de wens beschrijving. Onderaan kan de gebruiker het aantal trekkers, helpers en delers zien die op de wens hebben gereageerd. Voor de lay-out hebben we CSS-grid gebruikt om de wensen in vier kolommen te verdelen. Met de grid is het handiger omdat je kan de ruimte benutten en zoveel mogelijk wensen laten zien. 
+Op de wensen overzichtspagina kan de gebruiker verschillende wensen van anderen bekijken en lezen. Ze kunnen al een beeld krijgen waarover de wens gaat, want elke wens heeft een foto, een titel, de bijbehorende thema's en een preview van de wens beschrijving. Onderaan kan de gebruiker het aantal trekkers, helpers en delers zien die op de wens hebben gereageerd. Voor de lay-out hebben we CSS-grid gebruikt om de wensen in vier kolommen te verdelen. Met de grid is het handiger omdat je kan de ruimte benutten en zoveel mogelijk wensen laten zien. 
 
 #### Hoe word de dat opgehaald?
 In de server hebben we een functie geschreven hoe we de data vanuit de database ophalen. We moet per tabel een variabele maken om de data op te slaan. Dus voor de wensen hebben we de wensen informatie `suggestion` opgehaald, de thema's `themes` en de gebruikers `resident`. Daarna wordt de opgehaalde data naar de HTML gestuurd om de content te tonen. 
@@ -315,7 +312,7 @@ router.get("/", async (req, res) => {
 
 ```
 ### HTML structuur voor de wensen
-Dit is het structuur van de HTML pagina voor de wensen. Wij hebben vanuit de server de content vanuit de database opgehaald en op de pagina weergeeft. 
+Dit is het structuur van de HTML pagina voor de wensen. Wij hebben vanuit de server de content vanuit de database opgehaald en op de pagina weergegeven. 
 
 ```html
 <section class="thumbnail-container">
@@ -333,7 +330,6 @@ Dit is het structuur van de HTML pagina voor de wensen. Wij hebben vanuit de ser
                     <li><%=theme%></li>
                  <% }) %>
             </ul>
-
 
             <ul class="user-info">
                 <li>Pieter van der baas</li>
@@ -481,7 +477,7 @@ Dit is het structuur van de HTML pagina voor de wensen. Wij hebben vanuit de ser
 ## Laatst gemaakte wensen met de data daarbij
 ![Laatst gemaakte wens](https://github.com/K3A101/meesterproef-2223/raw/main/images/laatst-gemaakte-wensen.png)
 
-Tijdens de feedbacksessies, is naar voren gekomen om te vermijden om populaire wensen te zien. De kans wordt groot dat populaire wensen populairder worden en de nieuwe wensen blijven in de achtergrond. Wij dachten aan een oplossing om dit te vermijden. Onze oplossing was om aan de bovenkant van de overzichtspagina de drie recente gemaakte wensen te laten zien. Dan is het ook mogelijke om nieuwe en minder populaire wensen te bekijken. Hoe wordt bepaald dat een wens recent gemaakt is kan u bij de gepubliceerde datum en tijd zien. Voor meer duidelijkheid voor dit hebben we een stukje code toegevoegd waar we gaan uitleggen hoe het allemaal in elkaar zit Hieronder hebben we een stukje code gezet waar we kort gaan toelichten hoe dit functionaliteit in elkaar zit. 
+Tijdens de feedback sessies is naar voren gekomen te vermijden om populaire wensen te zien. De kans wordt groot dat populaire wensen nog populairder worden en de nieuwe wensen blijven in de achtergrond. Wij dachten aan een oplossing om dit te vermijden. Onze oplossing was om aan de bovenkant van de overzichtspagina de drie recente gemaakte wensen te laten zien. Dan is het ook mogelijke om nieuwe en minder populaire wensen te bekijken. Hoe wordt bepaald dat een wens recent gemaakt is kan u bij de gepubliceerde datum en tijd zien. Voor meer duidelijkheid hebben we een stukje code toegevoegd waar we gaan uitleggen hoe het allemaal in elkaar zit. Hieronder hebben we een stukje code gezet waar we kort toelichten hoe deze functionaliteit in elkaar zit. 
 
 ```js
 // De laatst gemaakte wensen
@@ -491,7 +487,7 @@ Tijdens de feedbacksessies, is naar voren gekomen om te vermijden om populaire w
     .order("created_at", { ascending: false })
     .limit(3);
 ```
-Met dit functie hierboven hebben we gemaakt in [route.js](https://github.com/RainbowJM/strandeiland/blob/main/routes/route.js). De code is geschreven met Express.js en JavaScript. Eerst worden de opgeslagen wensen vanuit de database gehaald met `.from("suggestion")` en in de `latestSuggestionData` variabel opgeslagen. Om de wensen te sorteren van nieuw naar oud wordt de `.order()` methode gebruikt. Dan wordt alle wensen geselecteerd en gesorteerd op datum met de parameter `created_at`. Om ervoor te zorgen dat er drie recente wensen per keer kan zien, hebben we de functie 
+Deze functie hierboven hebben we gemaakt in [route.js](https://github.com/RainbowJM/strandeiland/blob/main/routes/route.js). De code is geschreven met Express.js en JavaScript. Eerst worden de opgeslagen wensen vanuit de database gehaald met `.from("suggestion")` en in de `latestSuggestionData` variabel opgeslagen. Om de wensen te sorteren van nieuw naar oud wordt de `.order()` methode gebruikt. Dan wordt alle wensen geselecteerd en gesorteerd op datum met de parameter `created_at`. Om ervoor te zorgen dat er drie recente wensen per keer kan zien, hebben we de functie 
  `.limit(3)` toegevoegd. Daarna hebben we een object gemaakt waar we de data naar de HTML stuurt om dan de inhoud te tonen aan de gebruikers. 
 ```js
   res.render("index", {
@@ -533,7 +529,7 @@ Dit is de pagina waar we een for each loop hebben gemaakt waar op de array te it
 <summary> <h3>Filter</h3></summary>
 <br>
 
-De laatste functionaliteit op de wensen overzichtspagina is de filter. De filter is momenteel niet werkend maar wij hebben wel idee bedacht hoe die zou moeten werken. Wanneer de gebruikers de wensen filteren kunnen ze op basis van thema's doen. Dus de gebruiker moet dan op de filter dropdown menu klikken en er komt een vakje met de thema's tevoorschijn. Dan kunnen de gebruiker meerder thema's kiezen en de pagina verandert naar de wensen die deze thema's hebben. Ook kunnen de gebruikers dan hun keuzes wissen en weer een andere thema kiezen of verandert de pagina terug met alle wensen.  Qua code is het momenteel alleen mogelijk om de dropdownmnu te openen en thema's selecteren. Hieronder staat de code die ik heb gebruikt voor de code. 
+De laatste functionaliteit op de wensen overzichtspagina is de filter. De filter is momenteel niet werkend omdat de opdrachtgever aangaf dat zij deze techniek al beschikken en het dus niet nodig is dat wij dat werkend krijgen. Dus wij hebben wel het idee bedacht hoe die zou moeten werken. Wanneer de gebruikers de wensen filteren kunnen ze dit op basis van thema's doen. Dus de gebruiker moet dan op de filter dropdown menu klikken en er komt een vakje met de thema's tevoorschijn. Dan kunnen de gebruiker meerder thema's kiezen en de pagina verandert naar de wensen die deze thema's hebben. Ook kunnen de gebruikers dan hun keuzes wissen en weer een andere thema kiezen of verandert de pagina terug met alle wensen.  Qua code is het momenteel alleen mogelijk om de dropdown menu te openen en thema's selecteren. Hieronder staat de code die we hebben gebruikt voor de code. 
 
 ### HTML voor de filter
 ```html
@@ -766,9 +762,6 @@ input:checked+span {
   text-decoration: underline;
   line-height: 1.5;
 }
-
-
-
 ```
 
 </details>
@@ -884,9 +877,10 @@ router.get("/wens/:id", async (req, res) => {
 });
 ```
 
+Deze code haalt gegevens op uit de database met behulp van Supabase. De code zoekt een suggestie met een specifiek ID en haalt ook gerelateerde gegevens op, zoals residenten en thema's. Vervolgens worden de gegevens samengesteld en wordt een sjabloon ("suggestion") gerenderd met de verkregen gegevens. Als er fouten optreden bij het ophalen van de gegevens, worden deze in de console weergegeven.
+
 #### Html structuur voor detailpage fetch
 Dit is het structuur van de HTML pagina voor de detailpage wens. Wij hebben vanuit de server de content vanuit de database opgehaald en op de pagina weergegeven.
-
 
 ```html
 <!DOCTYPE html>
@@ -1672,14 +1666,12 @@ boxes.forEach((box) => {
 ***
 
 ## Het formulier
-Bij de formulier pagina, kan de gebruiker terecht komen om een wens aan te maken. De gebruiker maakt een wens aan voor veranderingen in strandeiland. De wensen worden naar de database verstuurt en die worden weer vertoond in de overzicht pagina. 
+Bij de formulier pagina kan de gebruiker een wens aanmaken. De gebruiker maakt een wens aan voor veranderingen in strandeiland. De wensen worden naar de database verstuurt met post en die worden weer getoond in de overzicht pagina. 
 Als je meer over de gebruikerspagina wil lezen kun je in de [productbiografie](https://github.com/laibaaac/meesterproef-2223) kijken.
-
 
 ![5dc2a675-4415-4bd9-adf5-a41567a9fdae](https://github.com/RainbowJM/strandeiland/assets/94360732/314a65f4-4f1f-42b3-a61d-482d599753d3)
 
 <img width="1300" alt="Schermafbeelding 2023-06-28 om 15 17 47" src="https://github.com/RainbowJM/strandeiland/assets/94360732/a1b6dfe5-5358-482c-a2a6-27a6270c1096">
-
 
 Hier is een link van het Figma bestand om het proces van de [formulier pagina](https://www.figma.com/file/Cgge9oYL0CnzDvwFD4tWuB/Minor-Web-en-Development-Meesterproef?type=design&node-id=1-329&mode=design&t=5Lk4YwvQcW79ve3S-0
 ) te bekijken
@@ -1700,7 +1692,7 @@ Hier is een link van het Figma bestand om het proces van de [formulier pagina](h
 De data van het formulier wordt natuurlijk gepost naar de database en die vindt plaats in de router.js. 
 Hier worden de thema's naar de suggestions gepost, de title, description, image link en thema's worden doorgestuurd. Het bestand zelf. nog niet. Hiervoor werd Multer aangeraden, maar ik had jammer genoeg geen tijd om het te kunnen implementeren. 
 
-Hieronder is mijn code voor het versturen van data vanuit het formulier naar de database te zien 
+Hieronder is de code voor het versturen van data vanuit het formulier naar de database te zien 
 
 ```javascript
 
@@ -1783,8 +1775,7 @@ router.post("/form", async (req, res) => {
 <details>
 <summary>Fetch</summary>
 <br>
-Ik fetch natuurlijk de thema's vanuit het api, dat is hier te zien in mijn javascript en via ejs (templete engine) haal ik het makkelijk weer terug in mijn html. 
-
+We fetchen de thema's vanuit de api, dat is hier te zien in de javascript en via ejs (templete engine) halen we het makkelijk weer terug in de html. 
 
 ```javascript
 router.get("/form", async (req, res) => {
@@ -1797,7 +1788,6 @@ router.get("/form", async (req, res) => {
   });
 });
 ```
-
 
 ```html
      <fieldset class="dropdown">
@@ -1827,9 +1817,8 @@ router.get("/form", async (req, res) => {
 <details>
 <summary>Localstorage</summary>
 <br>
-Het data opslaan in de localstorage is ook een feature die ik heb geimplementeerd. Tijdens het invullen van het formulier, als de gebruiker perongeluk op refresh klikt, dan kan alles weg zijn. Hiervoor sla ik de data in de localstorage op. 
-Dit keer neemt de code plaats in mijn script.js. 
-
+De data opslaan in de localstorage is ook een feature die is geïmplementeerd. Tijdens het invullen van het formulier, als de gebruiker per ongeluk op refresh klikt, dan kan alles weg zijn. Hier hebben we aan gedacht en wordt de data opgeslagen in de localstorage. 
+Dit keer neemt de code plaats in script.js. 
 
 ```javascript
 
@@ -1889,7 +1878,7 @@ function saveFormData() {
 ***
 
 ## Gebruikerspagina
-Elke wens heeft 1 of meerdere trekkers, delers en helpers. Elk van deze gebruiker heeft hun eigen pagina, waar je de informatie van de gebruikers terug zien.
+Elke wens heeft een of meerdere trekkers, delers en helpers. Elk van deze gebruiker heeft hun eigen pagina, waar je de informatie van de gebruikers terug zien.
 Je krijg de foto van de gebruikers zien en hun biografie.
 Verder zie je ook de wensen die de gebruiker heeft gemaakt en hun reacties bij andere wensen.
 Als je meer over de gebruikerspagina wilt lezen kun je in de [productbiografie](https://github.com/RainbowJM/meesterproef-2223) kijken.
