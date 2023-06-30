@@ -1694,8 +1694,6 @@ Hier is een link van het Figma bestand om het proces van de [formulier pagina](h
 
 ### Code
 
-</details>
-
 <details>
 <summary>Voeg toe (database post)</summary>
 <br>
