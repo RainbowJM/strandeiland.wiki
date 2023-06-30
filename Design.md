@@ -1878,7 +1878,7 @@ function saveFormData() {
 ***
 
 ## Gebruikerspagina
-Elke wens heeft een of meerdere trekkers, delers en helpers. Elk van deze gebruiker heeft hun eigen pagina, waar je de informatie van de gebruikers terug zien.
+Elke wens heeft een of meerdere trekkers, delers en helpers. Elk van deze gebruiker heeft hun eigen pagina, waar je de informatie van de gebruikers terug ziet.
 Je krijg de foto van de gebruikers zien en hun biografie.
 Verder zie je ook de wensen die de gebruiker heeft gemaakt en hun reacties bij andere wensen.
 Als je meer over de gebruikerspagina wilt lezen kun je in de [productbiografie](https://github.com/RainbowJM/meesterproef-2223) kijken.
@@ -2011,9 +2011,7 @@ h1#user-name {
 
 <img width="658" alt="Screenshot 2023-06-29 at 22 14 38" src="https://github.com/RainbowJM/strandeiland/assets/59873140/f9cbcbe6-4a94-4b06-a937-e80104a7779b">
 
-Aan de rechterkant boven in, vind je de onderdeel vaan je alle wensen die gemaakt werden door het gebruiker wordt weergegeven.
-Met de naam van de wens en de labels
-Verder zien je ook de trekkers, delers en helpers als icoontjes
+Aan de rechterkant boven in, vind je het onderdeel van alle wensen die gemaakt werden door het gebruiker. Deze worden hier weergegeven met de naam van de wens en de labels. Verder zie je ook de trekkers, delers en helpers als icoontjes.
 
 ### HTML
 ```html
@@ -2104,7 +2102,7 @@ Verder zien je ook de trekkers, delers en helpers als icoontjes
 <img width="636" alt="Screenshot 2023-06-29 at 22 24 08" src="https://github.com/RainbowJM/strandeiland/assets/59873140/3405db64-2195-4853-bc49-7db604a7619a">
 
 Hier zie je per gebruiker bij welke wens en wanneer ze een reactie hebben geplaatst.
-Dit is een soort van validatie, om een overzicht te houden van al je reaties.
+Dit is een soort van validatie om een overzicht te houden van al je reacties.
 
 ### HTML
 ```html
@@ -2189,14 +2187,13 @@ Dit is een soort van validatie, om een overzicht te houden van al je reaties.
 <summary> <h3>Fetchen van data<h3></summary>
 <br>
 
-Deze hele pagina, is een pagina die z'n data uit een database haalt via een API.
-Via de server file wordt dat gefetch en op basis van Id gecheckt of de data klopt met de id die wordt gegeven.
+Deze hele pagina is een pagina die data uit een database haalt via een API.
+Via de server file wordt dat gefetch en op basis van een Id gecheckt of de data klopt met de id die wordt gegeven.
 Als dit allemaal klopt wordt de data dan verstuurt naar de client-side en in de html/ejs gezet.
 
-De data wordt op gehaald door gebruik te maken van de functies die `supabes` biedt.
-In de url heb je de request parameter die dan wordt ge check, of het equal is aan de data die binnen komt.
-Als het equal si wordt die data dan gezet in een variable. 
-En hiermee gaa je aan de slag.
+De data wordt op gehaald door gebruik te maken van de functies die `Supabase` biedt.
+In de url heb je de request parameter die dan wordt gecheckt, of het equal is aan de data die binnen komt.
+Als het equal is wordt die data dan gezet in een variable en hiermee ga je aan de slag.
 
 Verder wordt de data van datum ook formaat naar Nederlandse formaat van vertonen van datum en tijd.
 Er wordt per suggestion die hoor bij die persoon, gekeken wat zijn de label die bij die wens hoort. 
