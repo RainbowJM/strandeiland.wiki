@@ -1693,19 +1693,138 @@ Hier is een link van het Figma bestand om het proces van de [formulier pagina](h
 - [x] De gebruiker kan een afbeelding uploaden door een bestand te selecteren
 
 ### Code
-<details>
-<summary>Fetch</summary>
-<br>
-
-idk
 
 </details>
 
 <details>
-<summary>Voeg toe</summary>
+<summary>Voeg toe (database post)</summary>
 <br>
+De data van het formulier wordt natuurlijk gepost naar de database en die vindt plaats in de router.js. 
+Hier worden de thema's naar de suggestions gepost, de title, description, image link en thema's worden doorgestuurd. Het bestand zelf. nog niet. Hiervoor werd Multer aangeraden, maar ik had jammer genoeg geen tijd om het te kunnen implementeren. 
 
-idk
+Hieronder is mijn code voor het versturen van data vanuit het formulier naar de database te zien 
+
+```javascript
+
+router.post("/form", async (req, res) => {
+  {
+    const { data, error } = await supabase
+      .from("suggestion")
+      .insert([
+        {
+          title: req.body.title,
+          description: req.body.description,
+          image: req.body.imageLink,
+        },
+      ])
+      .select();
+
+    const insertId = data.length > 0 ? data[0].id : null;
+    if (error || !insertId) {
+      throw error;
+    }
+
+    const themes = Array.isArray(req.body.theme)
+      ? req.body.theme
+      : [req.body.theme];
+
+      const {data: residentData, error: residentError} = await supabase
+      .from("resident")
+      .select()
+    if (residentError) {
+      console.error("Error:", residentError);
+    } else {
+      let random = Math.floor(Math.random() * residentData.length);
+      for (const resident of residentData) {
+        if (random === resident.id) {
+          const { error: residentSuggestionError } = await supabase
+            .from("resident_suggestion")
+            .insert([
+              {
+                resident_id: random,
+                suggestion_id: insertId,
+              },
+            ]);
+          if (residentSuggestionError) {
+            console.error("Error:", residentSuggestionError);
+          }
+        }
+      }
+    }
+
+    const themeInsertPromises = themes.map(async (theme) => {
+      const { data: themeData, error: themeError } = await supabase
+        .from("theme")
+        .select("id")
+        .eq("id", theme)
+        .single();
+      if (themeError) {
+        throw themeError;
+      }
+
+      const { error: suggestionThemeError } = await supabase
+        .from("suggestion_theme")
+        .insert([
+          {
+            suggestionId: insertId,
+            themeId: themeData.id,
+          },
+        ]);
+      if (suggestionThemeError) {
+        console.error("Error:", themeError || suggestionThemeError);
+      }
+    });
+
+    await Promise.all(themeInsertPromises);
+    res.render("sent", { title: "sent" });
+  }
+  });
+```
+
+
+
+
+<details>
+<summary>Fetch</summary>
+<br>
+Ik fetch natuurlijk de thema's vanuit het api, dat is hier te zien in mijn javascript en via ejs (templete engine) haal ik het makkelijk weer terug in mijn html. 
+
+
+```javascript
+router.get("/form", async (req, res) => {
+  const { data: themeData, error: themeError } = await supabase
+    .from("theme")
+    .select();
+  res.render("form", {
+    title: "Formulier",
+    themes: themeData,
+  });
+});
+```
+
+
+```html
+     <fieldset class="dropdown">
+                    <div class="selected-option" id="selectedOption" tabindex="0">Selecteer de passende thema's
+                    </div>
+                    <p class="valid">Kies maximaal uit 4 thema's</p>
+                    <div class="dropdown-container" id="themeDropdownMenu">
+                        <ul class="dropdown-menu">
+                            <% themes.forEach(theme =>{ %>
+                            <li>
+                                <label>
+                                    <input type="checkbox" value="<%= theme.id %>" name="theme">
+                                    <span>
+                                        <%= theme.label %>
+                                    </span>
+
+                                </label>
+                            </li>
+                            <% }); %>
+                        </ul>
+                    </div>
+                </fieldset>
+```
 
 </details>
 
