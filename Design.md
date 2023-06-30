@@ -1780,6 +1780,7 @@ router.post("/form", async (req, res) => {
 ```
 </details>
 
+<details>
 <summary>Fetch</summary>
 <br>
 Ik fetch natuurlijk de thema's vanuit het api, dat is hier te zien in mijn javascript en via ejs (templete engine) haal ik het makkelijk weer terug in mijn html. 
@@ -1822,7 +1823,7 @@ router.get("/form", async (req, res) => {
 ```
 
 </details>
-</details>
+
 
 ***
 
